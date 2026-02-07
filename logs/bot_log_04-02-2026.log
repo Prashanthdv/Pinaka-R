@@ -1,0 +1,2169 @@
+2026-02-04 06:34:59,728 - INFO - ================================================================================
+2026-02-04 06:34:59,731 - INFO - 🤖 BEST PERFORMANCE BOT - PAPER TRADING MODE
+2026-02-04 06:34:59,732 - INFO - ================================================================================
+2026-02-04 06:34:59,732 - INFO - Continuous scanning started. Press Ctrl+C to stop.
+2026-02-04 06:34:59,733 - INFO - New Trades: 09:36 - 14:20
+2026-02-04 06:34:59,734 - INFO - Square-Off Time: 15:10
+2026-02-04 06:34:59,734 - INFO - Max Concurrent Positions: 10
+2026-02-04 06:34:59,734 - INFO - Risk Per Trade: 1.0%
+2026-02-04 06:34:59,736 - INFO - ================================================================================
+2026-02-04 06:34:59,754 - INFO - 🔄 New trading day detected. Resetting daily counters.
+2026-02-04 06:34:59,755 - INFO - 📂 Loaded 0 active positions from file
+2026-02-04 06:34:59,755 - INFO - 📊 Today's stats: 0 trades, 0W/0L, P&L: ₹+0.00
+2026-02-04 06:34:59,755 - INFO - 📡 Subscribing to Redis channels for tick data...
+2026-02-04 06:34:59,763 - INFO - ✅ Subscribed to 101/101 symbols on Redis
+2026-02-04 06:34:59,764 - INFO - 📊 Redis tick data will be used for position monitoring
+2026-02-04 06:34:59,766 - INFO - 🔄 Position monitoring thread started (10-second intervals)
+2026-02-04 06:34:59,766 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:35:59,768 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:36:59,770 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:37:59,771 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:38:59,772 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:39:59,778 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:40:59,780 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:41:59,782 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:42:59,783 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:43:59,784 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:44:59,785 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:45:59,786 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:46:59,787 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:47:59,788 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:48:59,797 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:49:59,797 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:50:59,798 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:51:59,804 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:52:59,813 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:53:59,815 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:54:59,816 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:55:59,817 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:56:59,819 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:57:59,821 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:58:59,822 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 06:59:59,824 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:00:59,825 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:01:59,826 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:02:59,828 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:03:59,829 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:04:59,830 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:05:59,831 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:06:59,834 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:07:59,834 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:08:59,835 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:09:59,836 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:10:59,837 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:11:59,838 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:12:59,845 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:13:59,846 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:14:59,847 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:15:59,856 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:16:59,857 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:17:59,858 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:18:59,860 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:19:59,862 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:20:59,863 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:21:59,865 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:22:59,867 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:23:59,881 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:24:59,899 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:25:59,900 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:26:59,901 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:27:59,903 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:28:59,908 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:29:59,915 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:30:59,916 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:31:59,918 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:32:59,918 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:33:59,919 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:34:59,920 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:35:59,921 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:36:59,922 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:37:59,923 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:38:59,926 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:39:59,927 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:40:59,928 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:41:59,929 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:42:59,931 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:43:59,932 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:44:59,932 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:45:59,935 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:46:59,937 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:47:59,938 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:48:59,939 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:49:59,941 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:50:59,941 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:51:59,942 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:52:59,944 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:53:59,948 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:54:59,949 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:55:59,950 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:56:59,951 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:57:59,952 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:58:59,953 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 07:59:59,954 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:00:59,956 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:01:59,956 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:02:59,958 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:03:59,960 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:04:59,961 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:05:59,963 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:06:59,965 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:07:59,967 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:08:59,969 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:09:59,970 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:10:59,971 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:11:59,973 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:12:59,974 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:13:59,974 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:14:59,975 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:15:59,977 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:16:59,979 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:17:59,980 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:18:59,981 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:19:59,983 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:20:59,984 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:21:59,986 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:22:59,987 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:23:59,988 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:24:59,989 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:25:59,991 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:26:59,992 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:27:59,993 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:28:59,994 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:29:59,995 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:30:59,996 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:31:59,997 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:32:59,999 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:34:00,000 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:35:00,001 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:36:00,002 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:37:00,003 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:38:00,004 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:39:00,008 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:40:00,014 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:41:00,021 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:42:00,024 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:43:00,026 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:44:00,033 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:45:00,034 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:46:00,036 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:47:00,037 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:48:00,049 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:49:00,062 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:50:00,064 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:51:00,066 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:52:00,067 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:53:00,068 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:54:00,070 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:55:00,071 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:56:00,072 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:57:00,073 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:58:00,074 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 08:59:00,077 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:00:00,078 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:01:00,079 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:02:00,081 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:03:00,082 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:04:00,088 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:05:00,091 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:06:00,092 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:07:00,094 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:08:00,095 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:09:00,097 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:10:00,098 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:11:00,099 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:12:00,100 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:13:00,102 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:14:00,103 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:15:00,105 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:16:00,107 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:17:00,109 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:18:00,110 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:19:00,111 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:20:00,114 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:21:00,117 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:22:00,118 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:23:00,119 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:24:00,120 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:25:00,122 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:26:00,123 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:27:00,124 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:28:00,126 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:29:00,129 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:30:00,131 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:31:00,133 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:32:00,134 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:33:00,136 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:34:00,141 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:35:00,142 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 09:36:00,151 - INFO - ================================================================================
+2026-02-04 09:36:00,154 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:36:00,155 - INFO - Date: 04-02-2026 09:36:00
+2026-02-04 09:36:00,155 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:36:00,155 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:36:00,155 - INFO - ================================================================================
+2026-02-04 09:36:00,165 - INFO - Scanning 101 symbols...
+2026-02-04 09:36:22,860 - INFO - ================================================================================
+2026-02-04 09:36:22,867 - INFO - SCAN SUMMARY
+2026-02-04 09:36:22,868 - INFO - ================================================================================
+2026-02-04 09:36:22,868 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:36:22,869 - INFO - Signals Found:         0
+2026-02-04 09:36:22,870 - INFO - New Trades Executed:   0
+2026-02-04 09:36:22,870 - INFO - Active Positions:      0
+2026-02-04 09:36:22,870 - INFO - Total Trades Today:    0
+2026-02-04 09:36:22,870 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:36:22,870 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:36:22,870 - INFO - ================================================================================
+2026-02-04 09:36:22,874 - INFO - Next scan in 60 seconds...
+2026-02-04 09:37:22,881 - INFO - ================================================================================
+2026-02-04 09:37:22,882 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:37:22,882 - INFO - Date: 04-02-2026 09:37:22
+2026-02-04 09:37:22,883 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:37:22,883 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:37:22,883 - INFO - ================================================================================
+2026-02-04 09:37:22,883 - INFO - Scanning 101 symbols...
+2026-02-04 09:37:43,338 - INFO - ================================================================================
+2026-02-04 09:37:43,339 - INFO - SCAN SUMMARY
+2026-02-04 09:37:43,341 - INFO - ================================================================================
+2026-02-04 09:37:43,343 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:37:43,343 - INFO - Signals Found:         0
+2026-02-04 09:37:43,343 - INFO - New Trades Executed:   0
+2026-02-04 09:37:43,345 - INFO - Active Positions:      0
+2026-02-04 09:37:43,345 - INFO - Total Trades Today:    0
+2026-02-04 09:37:43,347 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:37:43,348 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:37:43,348 - INFO - ================================================================================
+2026-02-04 09:37:43,348 - INFO - Next scan in 60 seconds...
+2026-02-04 09:38:43,351 - INFO - ================================================================================
+2026-02-04 09:38:43,351 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:38:43,351 - INFO - Date: 04-02-2026 09:38:43
+2026-02-04 09:38:43,351 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:38:43,353 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:38:43,353 - INFO - ================================================================================
+2026-02-04 09:38:43,353 - INFO - Scanning 101 symbols...
+2026-02-04 09:39:03,057 - INFO - ================================================================================
+2026-02-04 09:39:03,058 - INFO - SCAN SUMMARY
+2026-02-04 09:39:03,058 - INFO - ================================================================================
+2026-02-04 09:39:03,059 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:39:03,060 - INFO - Signals Found:         0
+2026-02-04 09:39:03,061 - INFO - New Trades Executed:   0
+2026-02-04 09:39:03,061 - INFO - Active Positions:      0
+2026-02-04 09:39:03,061 - INFO - Total Trades Today:    0
+2026-02-04 09:39:03,062 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:39:03,063 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:39:03,063 - INFO - ================================================================================
+2026-02-04 09:39:03,064 - INFO - Next scan in 60 seconds...
+2026-02-04 09:40:03,066 - INFO - ================================================================================
+2026-02-04 09:40:03,066 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:40:03,066 - INFO - Date: 04-02-2026 09:40:03
+2026-02-04 09:40:03,066 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:40:03,068 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:40:03,068 - INFO - ================================================================================
+2026-02-04 09:40:03,068 - INFO - Scanning 101 symbols...
+2026-02-04 09:40:23,235 - INFO - ================================================================================
+2026-02-04 09:40:23,235 - INFO - SCAN SUMMARY
+2026-02-04 09:40:23,235 - INFO - ================================================================================
+2026-02-04 09:40:23,239 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:40:23,240 - INFO - Signals Found:         0
+2026-02-04 09:40:23,240 - INFO - New Trades Executed:   0
+2026-02-04 09:40:23,240 - INFO - Active Positions:      0
+2026-02-04 09:40:23,241 - INFO - Total Trades Today:    0
+2026-02-04 09:40:23,241 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:40:23,243 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:40:23,244 - INFO - ================================================================================
+2026-02-04 09:40:23,246 - INFO - Next scan in 60 seconds...
+2026-02-04 09:41:23,247 - INFO - ================================================================================
+2026-02-04 09:41:23,247 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:41:23,247 - INFO - Date: 04-02-2026 09:41:23
+2026-02-04 09:41:23,247 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:41:23,247 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:41:23,247 - INFO - ================================================================================
+2026-02-04 09:41:23,251 - INFO - Scanning 101 symbols...
+2026-02-04 09:41:43,654 - INFO - ================================================================================
+2026-02-04 09:41:43,654 - INFO - SCAN SUMMARY
+2026-02-04 09:41:43,654 - INFO - ================================================================================
+2026-02-04 09:41:43,654 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:41:43,656 - INFO - Signals Found:         0
+2026-02-04 09:41:43,656 - INFO - New Trades Executed:   0
+2026-02-04 09:41:43,658 - INFO - Active Positions:      0
+2026-02-04 09:41:43,658 - INFO - Total Trades Today:    0
+2026-02-04 09:41:43,659 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:41:43,659 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:41:43,659 - INFO - ================================================================================
+2026-02-04 09:41:43,661 - INFO - Next scan in 60 seconds...
+2026-02-04 09:42:43,662 - INFO - ================================================================================
+2026-02-04 09:42:43,662 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:42:43,662 - INFO - Date: 04-02-2026 09:42:43
+2026-02-04 09:42:43,662 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:42:43,662 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:42:43,662 - INFO - ================================================================================
+2026-02-04 09:42:43,662 - INFO - Scanning 101 symbols...
+2026-02-04 09:43:02,135 - INFO - ================================================================================
+2026-02-04 09:43:02,135 - INFO - SCAN SUMMARY
+2026-02-04 09:43:02,135 - INFO - ================================================================================
+2026-02-04 09:43:02,137 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:43:02,137 - INFO - Signals Found:         0
+2026-02-04 09:43:02,137 - INFO - New Trades Executed:   0
+2026-02-04 09:43:02,137 - INFO - Active Positions:      0
+2026-02-04 09:43:02,139 - INFO - Total Trades Today:    0
+2026-02-04 09:43:02,139 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:43:02,141 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:43:02,141 - INFO - ================================================================================
+2026-02-04 09:43:02,141 - INFO - Next scan in 60 seconds...
+2026-02-04 09:44:02,143 - INFO - ================================================================================
+2026-02-04 09:44:02,143 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:44:02,145 - INFO - Date: 04-02-2026 09:44:02
+2026-02-04 09:44:02,145 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:44:02,146 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:44:02,146 - INFO - ================================================================================
+2026-02-04 09:44:02,146 - INFO - Scanning 101 symbols...
+2026-02-04 09:44:20,215 - INFO - ================================================================================
+2026-02-04 09:44:20,215 - INFO - SCAN SUMMARY
+2026-02-04 09:44:20,217 - INFO - ================================================================================
+2026-02-04 09:44:20,217 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:44:20,217 - INFO - Signals Found:         0
+2026-02-04 09:44:20,217 - INFO - New Trades Executed:   0
+2026-02-04 09:44:20,219 - INFO - Active Positions:      0
+2026-02-04 09:44:20,219 - INFO - Total Trades Today:    0
+2026-02-04 09:44:20,219 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:44:20,221 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:44:20,221 - INFO - ================================================================================
+2026-02-04 09:44:20,222 - INFO - Next scan in 60 seconds...
+2026-02-04 09:45:20,223 - INFO - ================================================================================
+2026-02-04 09:45:20,223 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:45:20,223 - INFO - Date: 04-02-2026 09:45:20
+2026-02-04 09:45:20,223 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:45:20,226 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:45:20,226 - INFO - ================================================================================
+2026-02-04 09:45:20,227 - INFO - Scanning 101 symbols...
+2026-02-04 09:45:48,072 - INFO - ================================================================================
+2026-02-04 09:45:48,074 - INFO - SCAN SUMMARY
+2026-02-04 09:45:48,075 - INFO - ================================================================================
+2026-02-04 09:45:48,075 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:45:48,078 - INFO - Signals Found:         0
+2026-02-04 09:45:48,090 - INFO - New Trades Executed:   0
+2026-02-04 09:45:48,090 - INFO - Active Positions:      0
+2026-02-04 09:45:48,093 - INFO - Total Trades Today:    0
+2026-02-04 09:45:48,093 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:45:48,095 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:45:48,096 - INFO - ================================================================================
+2026-02-04 09:45:48,097 - INFO - Next scan in 60 seconds...
+2026-02-04 09:46:48,098 - INFO - ================================================================================
+2026-02-04 09:46:48,098 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:46:48,098 - INFO - Date: 04-02-2026 09:46:48
+2026-02-04 09:46:48,100 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:46:48,100 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:46:48,100 - INFO - ================================================================================
+2026-02-04 09:46:48,100 - INFO - Scanning 101 symbols...
+2026-02-04 09:47:11,729 - INFO - ================================================================================
+2026-02-04 09:47:11,729 - INFO - SCAN SUMMARY
+2026-02-04 09:47:11,732 - INFO - ================================================================================
+2026-02-04 09:47:11,732 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:47:11,734 - INFO - Signals Found:         0
+2026-02-04 09:47:11,734 - INFO - New Trades Executed:   0
+2026-02-04 09:47:11,735 - INFO - Active Positions:      0
+2026-02-04 09:47:11,737 - INFO - Total Trades Today:    0
+2026-02-04 09:47:11,737 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:47:11,737 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:47:11,739 - INFO - ================================================================================
+2026-02-04 09:47:11,740 - INFO - Next scan in 60 seconds...
+2026-02-04 09:48:11,741 - INFO - ================================================================================
+2026-02-04 09:48:11,741 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:48:11,741 - INFO - Date: 04-02-2026 09:48:11
+2026-02-04 09:48:11,741 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:48:11,741 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:48:11,741 - INFO - ================================================================================
+2026-02-04 09:48:11,745 - INFO - Scanning 101 symbols...
+2026-02-04 09:48:28,826 - INFO - ================================================================================
+2026-02-04 09:48:28,826 - INFO - SCAN SUMMARY
+2026-02-04 09:48:28,826 - INFO - ================================================================================
+2026-02-04 09:48:28,826 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:48:28,826 - INFO - Signals Found:         0
+2026-02-04 09:48:28,826 - INFO - New Trades Executed:   0
+2026-02-04 09:48:28,831 - INFO - Active Positions:      0
+2026-02-04 09:48:28,831 - INFO - Total Trades Today:    0
+2026-02-04 09:48:28,831 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:48:28,831 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:48:28,831 - INFO - ================================================================================
+2026-02-04 09:48:28,831 - INFO - Next scan in 60 seconds...
+2026-02-04 09:49:28,835 - INFO - ================================================================================
+2026-02-04 09:49:28,835 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:49:28,835 - INFO - Date: 04-02-2026 09:49:28
+2026-02-04 09:49:28,835 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:49:28,838 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:49:28,839 - INFO - ================================================================================
+2026-02-04 09:49:28,839 - INFO - Scanning 101 symbols...
+2026-02-04 09:49:45,749 - INFO - ================================================================================
+2026-02-04 09:49:45,749 - INFO - SCAN SUMMARY
+2026-02-04 09:49:45,751 - INFO - ================================================================================
+2026-02-04 09:49:45,751 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:49:45,751 - INFO - Signals Found:         0
+2026-02-04 09:49:45,751 - INFO - New Trades Executed:   0
+2026-02-04 09:49:45,754 - INFO - Active Positions:      0
+2026-02-04 09:49:45,754 - INFO - Total Trades Today:    0
+2026-02-04 09:49:45,754 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:49:45,754 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:49:45,754 - INFO - ================================================================================
+2026-02-04 09:49:45,757 - INFO - Next scan in 60 seconds...
+2026-02-04 09:50:45,758 - INFO - ================================================================================
+2026-02-04 09:50:45,759 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:50:45,759 - INFO - Date: 04-02-2026 09:50:45
+2026-02-04 09:50:45,762 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:50:45,763 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:50:45,765 - INFO - ================================================================================
+2026-02-04 09:50:45,765 - INFO - Scanning 101 symbols...
+2026-02-04 09:51:08,642 - INFO - ================================================================================
+2026-02-04 09:51:08,644 - INFO - SCAN SUMMARY
+2026-02-04 09:51:08,644 - INFO - ================================================================================
+2026-02-04 09:51:08,644 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:51:08,646 - INFO - Signals Found:         0
+2026-02-04 09:51:08,646 - INFO - New Trades Executed:   0
+2026-02-04 09:51:08,647 - INFO - Active Positions:      0
+2026-02-04 09:51:08,648 - INFO - Total Trades Today:    0
+2026-02-04 09:51:08,648 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:51:08,648 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:51:08,650 - INFO - ================================================================================
+2026-02-04 09:51:08,653 - INFO - Next scan in 60 seconds...
+2026-02-04 09:52:08,654 - INFO - ================================================================================
+2026-02-04 09:52:08,654 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:52:08,656 - INFO - Date: 04-02-2026 09:52:08
+2026-02-04 09:52:08,656 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:52:08,656 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:52:08,657 - INFO - ================================================================================
+2026-02-04 09:52:08,657 - INFO - Scanning 101 symbols...
+2026-02-04 09:52:26,407 - INFO - ================================================================================
+2026-02-04 09:52:26,409 - INFO - SCAN SUMMARY
+2026-02-04 09:52:26,409 - INFO - ================================================================================
+2026-02-04 09:52:26,410 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:52:26,410 - INFO - Signals Found:         0
+2026-02-04 09:52:26,410 - INFO - New Trades Executed:   0
+2026-02-04 09:52:26,412 - INFO - Active Positions:      0
+2026-02-04 09:52:26,413 - INFO - Total Trades Today:    0
+2026-02-04 09:52:26,413 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:52:26,414 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:52:26,414 - INFO - ================================================================================
+2026-02-04 09:52:26,415 - INFO - Next scan in 60 seconds...
+2026-02-04 09:53:26,416 - INFO - ================================================================================
+2026-02-04 09:53:26,417 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:53:26,417 - INFO - Date: 04-02-2026 09:53:26
+2026-02-04 09:53:26,418 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:53:26,418 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:53:26,418 - INFO - ================================================================================
+2026-02-04 09:53:26,419 - INFO - Scanning 101 symbols...
+2026-02-04 09:53:43,423 - INFO - ================================================================================
+2026-02-04 09:53:43,423 - INFO - SCAN SUMMARY
+2026-02-04 09:53:43,425 - INFO - ================================================================================
+2026-02-04 09:53:43,425 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:53:43,425 - INFO - Signals Found:         0
+2026-02-04 09:53:43,425 - INFO - New Trades Executed:   0
+2026-02-04 09:53:43,425 - INFO - Active Positions:      0
+2026-02-04 09:53:43,428 - INFO - Total Trades Today:    0
+2026-02-04 09:53:43,428 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:53:43,428 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:53:43,428 - INFO - ================================================================================
+2026-02-04 09:53:43,428 - INFO - Next scan in 60 seconds...
+2026-02-04 09:54:43,432 - INFO - ================================================================================
+2026-02-04 09:54:43,432 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:54:43,434 - INFO - Date: 04-02-2026 09:54:43
+2026-02-04 09:54:43,434 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:54:43,435 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:54:43,436 - INFO - ================================================================================
+2026-02-04 09:54:43,436 - INFO - Scanning 101 symbols...
+2026-02-04 09:55:02,218 - INFO - ================================================================================
+2026-02-04 09:55:02,220 - INFO - SCAN SUMMARY
+2026-02-04 09:55:02,220 - INFO - ================================================================================
+2026-02-04 09:55:02,220 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:55:02,220 - INFO - Signals Found:         0
+2026-02-04 09:55:02,220 - INFO - New Trades Executed:   0
+2026-02-04 09:55:02,223 - INFO - Active Positions:      0
+2026-02-04 09:55:02,223 - INFO - Total Trades Today:    0
+2026-02-04 09:55:02,225 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:55:02,225 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:55:02,225 - INFO - ================================================================================
+2026-02-04 09:55:02,226 - INFO - Next scan in 60 seconds...
+2026-02-04 09:56:02,228 - INFO - ================================================================================
+2026-02-04 09:56:02,228 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:56:02,230 - INFO - Date: 04-02-2026 09:56:02
+2026-02-04 09:56:02,230 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:56:02,231 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:56:02,231 - INFO - ================================================================================
+2026-02-04 09:56:02,231 - INFO - Scanning 101 symbols...
+2026-02-04 09:56:23,107 - INFO - ================================================================================
+2026-02-04 09:56:23,107 - INFO - SCAN SUMMARY
+2026-02-04 09:56:23,108 - INFO - ================================================================================
+2026-02-04 09:56:23,108 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:56:23,109 - INFO - Signals Found:         0
+2026-02-04 09:56:23,109 - INFO - New Trades Executed:   0
+2026-02-04 09:56:23,110 - INFO - Active Positions:      0
+2026-02-04 09:56:23,110 - INFO - Total Trades Today:    0
+2026-02-04 09:56:23,111 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:56:23,111 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:56:23,111 - INFO - ================================================================================
+2026-02-04 09:56:23,112 - INFO - Next scan in 60 seconds...
+2026-02-04 09:57:23,113 - INFO - ================================================================================
+2026-02-04 09:57:23,113 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:57:23,113 - INFO - Date: 04-02-2026 09:57:23
+2026-02-04 09:57:23,113 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:57:23,113 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:57:23,113 - INFO - ================================================================================
+2026-02-04 09:57:23,113 - INFO - Scanning 101 symbols...
+2026-02-04 09:57:45,555 - INFO - ================================================================================
+2026-02-04 09:57:45,555 - INFO - SCAN SUMMARY
+2026-02-04 09:57:45,559 - INFO - ================================================================================
+2026-02-04 09:57:45,559 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:57:45,559 - INFO - Signals Found:         0
+2026-02-04 09:57:45,559 - INFO - New Trades Executed:   0
+2026-02-04 09:57:45,559 - INFO - Active Positions:      0
+2026-02-04 09:57:45,561 - INFO - Total Trades Today:    0
+2026-02-04 09:57:45,562 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:57:45,562 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:57:45,563 - INFO - ================================================================================
+2026-02-04 09:57:45,563 - INFO - Next scan in 60 seconds...
+2026-02-04 09:58:45,565 - INFO - ================================================================================
+2026-02-04 09:58:45,565 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 09:58:45,565 - INFO - Date: 04-02-2026 09:58:45
+2026-02-04 09:58:45,565 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 09:58:45,565 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 09:58:45,565 - INFO - ================================================================================
+2026-02-04 09:58:45,568 - INFO - Scanning 101 symbols...
+2026-02-04 09:59:04,603 - INFO - ================================================================================
+2026-02-04 09:59:04,605 - INFO - SCAN SUMMARY
+2026-02-04 09:59:04,605 - INFO - ================================================================================
+2026-02-04 09:59:04,605 - INFO - Total Symbols Scanned: 101
+2026-02-04 09:59:04,607 - INFO - Signals Found:         0
+2026-02-04 09:59:04,607 - INFO - New Trades Executed:   0
+2026-02-04 09:59:04,607 - INFO - Active Positions:      0
+2026-02-04 09:59:04,609 - INFO - Total Trades Today:    0
+2026-02-04 09:59:04,609 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 09:59:04,609 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 09:59:04,610 - INFO - ================================================================================
+2026-02-04 09:59:04,610 - INFO - Next scan in 60 seconds...
+2026-02-04 10:00:04,612 - INFO - ================================================================================
+2026-02-04 10:00:04,612 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:00:04,612 - INFO - Date: 04-02-2026 10:00:04
+2026-02-04 10:00:04,612 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:00:04,612 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:00:04,612 - INFO - ================================================================================
+2026-02-04 10:00:04,612 - INFO - Scanning 101 symbols...
+2026-02-04 10:00:21,872 - INFO - ================================================================================
+2026-02-04 10:00:21,872 - INFO - SCAN SUMMARY
+2026-02-04 10:00:21,873 - INFO - ================================================================================
+2026-02-04 10:00:21,873 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:00:21,873 - INFO - Signals Found:         0
+2026-02-04 10:00:21,875 - INFO - New Trades Executed:   0
+2026-02-04 10:00:21,875 - INFO - Active Positions:      0
+2026-02-04 10:00:21,875 - INFO - Total Trades Today:    0
+2026-02-04 10:00:21,877 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:00:21,877 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:00:21,877 - INFO - ================================================================================
+2026-02-04 10:00:21,879 - INFO - Next scan in 60 seconds...
+2026-02-04 10:01:21,880 - INFO - ================================================================================
+2026-02-04 10:01:21,881 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:01:21,881 - INFO - Date: 04-02-2026 10:01:21
+2026-02-04 10:01:21,881 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:01:21,883 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:01:21,883 - INFO - ================================================================================
+2026-02-04 10:01:21,884 - INFO - Scanning 101 symbols...
+2026-02-04 10:01:41,508 - INFO - ================================================================================
+2026-02-04 10:01:41,508 - INFO - SCAN SUMMARY
+2026-02-04 10:01:41,508 - INFO - ================================================================================
+2026-02-04 10:01:41,508 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:01:41,508 - INFO - Signals Found:         0
+2026-02-04 10:01:41,508 - INFO - New Trades Executed:   0
+2026-02-04 10:01:41,512 - INFO - Active Positions:      0
+2026-02-04 10:01:41,512 - INFO - Total Trades Today:    0
+2026-02-04 10:01:41,512 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:01:41,512 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:01:41,512 - INFO - ================================================================================
+2026-02-04 10:01:41,512 - INFO - Next scan in 60 seconds...
+2026-02-04 10:02:41,515 - INFO - ================================================================================
+2026-02-04 10:02:41,516 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:02:41,516 - INFO - Date: 04-02-2026 10:02:41
+2026-02-04 10:02:41,516 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:02:41,518 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:02:41,518 - INFO - ================================================================================
+2026-02-04 10:02:41,519 - INFO - Scanning 101 symbols...
+2026-02-04 10:02:59,041 - INFO - ================================================================================
+2026-02-04 10:02:59,043 - INFO - SCAN SUMMARY
+2026-02-04 10:02:59,045 - INFO - ================================================================================
+2026-02-04 10:02:59,046 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:02:59,048 - INFO - Signals Found:         0
+2026-02-04 10:02:59,048 - INFO - New Trades Executed:   0
+2026-02-04 10:02:59,049 - INFO - Active Positions:      0
+2026-02-04 10:02:59,051 - INFO - Total Trades Today:    0
+2026-02-04 10:02:59,052 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:02:59,053 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:02:59,054 - INFO - ================================================================================
+2026-02-04 10:02:59,055 - INFO - Next scan in 60 seconds...
+2026-02-04 10:03:59,056 - INFO - ================================================================================
+2026-02-04 10:03:59,056 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:03:59,056 - INFO - Date: 04-02-2026 10:03:59
+2026-02-04 10:03:59,056 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:03:59,056 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:03:59,056 - INFO - ================================================================================
+2026-02-04 10:03:59,056 - INFO - Scanning 101 symbols...
+2026-02-04 10:04:15,580 - INFO - ================================================================================
+2026-02-04 10:04:15,582 - INFO - SCAN SUMMARY
+2026-02-04 10:04:15,582 - INFO - ================================================================================
+2026-02-04 10:04:15,582 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:04:15,582 - INFO - Signals Found:         0
+2026-02-04 10:04:15,584 - INFO - New Trades Executed:   0
+2026-02-04 10:04:15,584 - INFO - Active Positions:      0
+2026-02-04 10:04:15,584 - INFO - Total Trades Today:    0
+2026-02-04 10:04:15,585 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:04:15,586 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:04:15,586 - INFO - ================================================================================
+2026-02-04 10:04:15,586 - INFO - Next scan in 60 seconds...
+2026-02-04 10:05:15,589 - INFO - ================================================================================
+2026-02-04 10:05:15,589 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:05:15,592 - INFO - Date: 04-02-2026 10:05:15
+2026-02-04 10:05:15,594 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:05:15,596 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:05:15,600 - INFO - ================================================================================
+2026-02-04 10:05:15,602 - INFO - Scanning 101 symbols...
+2026-02-04 10:05:36,549 - INFO - ================================================================================
+2026-02-04 10:05:36,549 - INFO - SCAN SUMMARY
+2026-02-04 10:05:36,551 - INFO - ================================================================================
+2026-02-04 10:05:36,551 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:05:36,552 - INFO - Signals Found:         0
+2026-02-04 10:05:36,552 - INFO - New Trades Executed:   0
+2026-02-04 10:05:36,552 - INFO - Active Positions:      0
+2026-02-04 10:05:36,552 - INFO - Total Trades Today:    0
+2026-02-04 10:05:36,552 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:05:36,554 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:05:36,554 - INFO - ================================================================================
+2026-02-04 10:05:36,557 - INFO - Next scan in 60 seconds...
+2026-02-04 10:06:36,558 - INFO - ================================================================================
+2026-02-04 10:06:36,558 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:06:36,560 - INFO - Date: 04-02-2026 10:06:36
+2026-02-04 10:06:36,560 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:06:36,560 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:06:36,562 - INFO - ================================================================================
+2026-02-04 10:06:36,562 - INFO - Scanning 101 symbols...
+2026-02-04 10:07:00,307 - INFO - ================================================================================
+2026-02-04 10:07:00,308 - INFO - SCAN SUMMARY
+2026-02-04 10:07:00,308 - INFO - ================================================================================
+2026-02-04 10:07:00,309 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:07:00,309 - INFO - Signals Found:         0
+2026-02-04 10:07:00,310 - INFO - New Trades Executed:   0
+2026-02-04 10:07:00,311 - INFO - Active Positions:      0
+2026-02-04 10:07:00,311 - INFO - Total Trades Today:    0
+2026-02-04 10:07:00,311 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:07:00,313 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:07:00,313 - INFO - ================================================================================
+2026-02-04 10:07:00,313 - INFO - Next scan in 60 seconds...
+2026-02-04 10:08:00,315 - INFO - ================================================================================
+2026-02-04 10:08:00,315 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:08:00,315 - INFO - Date: 04-02-2026 10:08:00
+2026-02-04 10:08:00,315 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:08:00,315 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:08:00,318 - INFO - ================================================================================
+2026-02-04 10:08:00,318 - INFO - Scanning 101 symbols...
+2026-02-04 10:08:18,617 - INFO - ================================================================================
+2026-02-04 10:08:18,618 - INFO - SCAN SUMMARY
+2026-02-04 10:08:18,618 - INFO - ================================================================================
+2026-02-04 10:08:18,619 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:08:18,619 - INFO - Signals Found:         0
+2026-02-04 10:08:18,620 - INFO - New Trades Executed:   0
+2026-02-04 10:08:18,621 - INFO - Active Positions:      0
+2026-02-04 10:08:18,622 - INFO - Total Trades Today:    0
+2026-02-04 10:08:18,622 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:08:18,623 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:08:18,624 - INFO - ================================================================================
+2026-02-04 10:08:18,625 - INFO - Next scan in 60 seconds...
+2026-02-04 10:09:18,626 - INFO - ================================================================================
+2026-02-04 10:09:18,626 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:09:18,627 - INFO - Date: 04-02-2026 10:09:18
+2026-02-04 10:09:18,627 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:09:18,627 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:09:18,627 - INFO - ================================================================================
+2026-02-04 10:09:18,627 - INFO - Scanning 101 symbols...
+2026-02-04 10:09:35,643 - INFO - ================================================================================
+2026-02-04 10:09:35,643 - INFO - SCAN SUMMARY
+2026-02-04 10:09:35,643 - INFO - ================================================================================
+2026-02-04 10:09:35,643 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:09:35,643 - INFO - Signals Found:         0
+2026-02-04 10:09:35,643 - INFO - New Trades Executed:   0
+2026-02-04 10:09:35,643 - INFO - Active Positions:      0
+2026-02-04 10:09:35,643 - INFO - Total Trades Today:    0
+2026-02-04 10:09:35,643 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:09:35,643 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:09:35,649 - INFO - ================================================================================
+2026-02-04 10:09:35,649 - INFO - Next scan in 60 seconds...
+2026-02-04 10:10:35,650 - INFO - ================================================================================
+2026-02-04 10:10:35,650 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:10:35,650 - INFO - Date: 04-02-2026 10:10:35
+2026-02-04 10:10:35,650 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:10:35,650 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:10:35,653 - INFO - ================================================================================
+2026-02-04 10:10:35,653 - INFO - Scanning 101 symbols...
+2026-02-04 10:10:58,820 - INFO - ================================================================================
+2026-02-04 10:10:58,820 - INFO - SCAN SUMMARY
+2026-02-04 10:10:58,820 - INFO - ================================================================================
+2026-02-04 10:10:58,822 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:10:58,822 - INFO - Signals Found:         0
+2026-02-04 10:10:58,822 - INFO - New Trades Executed:   0
+2026-02-04 10:10:58,822 - INFO - Active Positions:      0
+2026-02-04 10:10:58,822 - INFO - Total Trades Today:    0
+2026-02-04 10:10:58,822 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:10:58,826 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:10:58,827 - INFO - ================================================================================
+2026-02-04 10:10:58,827 - INFO - Next scan in 60 seconds...
+2026-02-04 10:11:58,829 - INFO - ================================================================================
+2026-02-04 10:11:58,831 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:11:58,834 - INFO - Date: 04-02-2026 10:11:58
+2026-02-04 10:11:58,840 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:11:58,842 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:11:58,843 - INFO - ================================================================================
+2026-02-04 10:11:58,844 - INFO - Scanning 101 symbols...
+2026-02-04 10:12:19,628 - INFO - ================================================================================
+2026-02-04 10:12:19,628 - INFO - SCAN SUMMARY
+2026-02-04 10:12:19,630 - INFO - ================================================================================
+2026-02-04 10:12:19,630 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:12:19,630 - INFO - Signals Found:         0
+2026-02-04 10:12:19,630 - INFO - New Trades Executed:   0
+2026-02-04 10:12:19,632 - INFO - Active Positions:      0
+2026-02-04 10:12:19,632 - INFO - Total Trades Today:    0
+2026-02-04 10:12:19,632 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:12:19,632 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:12:19,632 - INFO - ================================================================================
+2026-02-04 10:12:19,634 - INFO - Next scan in 60 seconds...
+2026-02-04 10:13:19,636 - INFO - ================================================================================
+2026-02-04 10:13:19,636 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:13:19,636 - INFO - Date: 04-02-2026 10:13:19
+2026-02-04 10:13:19,638 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:13:19,638 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:13:19,638 - INFO - ================================================================================
+2026-02-04 10:13:19,639 - INFO - Scanning 101 symbols...
+2026-02-04 10:13:37,138 - INFO - ================================================================================
+2026-02-04 10:13:37,143 - INFO - SCAN SUMMARY
+2026-02-04 10:13:37,143 - INFO - ================================================================================
+2026-02-04 10:13:37,143 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:13:37,143 - INFO - Signals Found:         0
+2026-02-04 10:13:37,145 - INFO - New Trades Executed:   0
+2026-02-04 10:13:37,145 - INFO - Active Positions:      0
+2026-02-04 10:13:37,145 - INFO - Total Trades Today:    0
+2026-02-04 10:13:37,146 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:13:37,146 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:13:37,146 - INFO - ================================================================================
+2026-02-04 10:13:37,146 - INFO - Next scan in 60 seconds...
+2026-02-04 10:14:37,148 - INFO - ================================================================================
+2026-02-04 10:14:37,148 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:14:37,148 - INFO - Date: 04-02-2026 10:14:37
+2026-02-04 10:14:37,148 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:14:37,148 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:14:37,151 - INFO - ================================================================================
+2026-02-04 10:14:37,152 - INFO - Scanning 101 symbols...
+2026-02-04 10:14:55,484 - INFO - ================================================================================
+2026-02-04 10:14:55,487 - INFO - SCAN SUMMARY
+2026-02-04 10:14:55,487 - INFO - ================================================================================
+2026-02-04 10:14:55,488 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:14:55,489 - INFO - Signals Found:         0
+2026-02-04 10:14:55,489 - INFO - New Trades Executed:   0
+2026-02-04 10:14:55,489 - INFO - Active Positions:      0
+2026-02-04 10:14:55,489 - INFO - Total Trades Today:    0
+2026-02-04 10:14:55,491 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:14:55,491 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:14:55,491 - INFO - ================================================================================
+2026-02-04 10:14:55,492 - INFO - Next scan in 60 seconds...
+2026-02-04 10:15:55,494 - INFO - ================================================================================
+2026-02-04 10:15:55,496 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:15:55,498 - INFO - Date: 04-02-2026 10:15:55
+2026-02-04 10:15:55,498 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:15:55,498 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:15:55,502 - INFO - ================================================================================
+2026-02-04 10:15:55,502 - INFO - Scanning 101 symbols...
+2026-02-04 10:16:17,454 - INFO - ================================================================================
+2026-02-04 10:16:17,456 - INFO - SCAN SUMMARY
+2026-02-04 10:16:17,456 - INFO - ================================================================================
+2026-02-04 10:16:17,456 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:16:17,456 - INFO - Signals Found:         0
+2026-02-04 10:16:17,458 - INFO - New Trades Executed:   0
+2026-02-04 10:16:17,458 - INFO - Active Positions:      0
+2026-02-04 10:16:17,458 - INFO - Total Trades Today:    0
+2026-02-04 10:16:17,458 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:16:17,458 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:16:17,460 - INFO - ================================================================================
+2026-02-04 10:16:17,460 - INFO - Next scan in 60 seconds...
+2026-02-04 10:17:17,462 - INFO - ================================================================================
+2026-02-04 10:17:17,464 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:17:17,464 - INFO - Date: 04-02-2026 10:17:17
+2026-02-04 10:17:17,465 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:17:17,466 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:17:17,467 - INFO - ================================================================================
+2026-02-04 10:17:17,467 - INFO - Scanning 101 symbols...
+2026-02-04 10:17:35,705 - INFO - ================================================================================
+2026-02-04 10:17:35,705 - INFO - SCAN SUMMARY
+2026-02-04 10:17:35,707 - INFO - ================================================================================
+2026-02-04 10:17:35,707 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:17:35,707 - INFO - Signals Found:         0
+2026-02-04 10:17:35,709 - INFO - New Trades Executed:   0
+2026-02-04 10:17:35,709 - INFO - Active Positions:      0
+2026-02-04 10:17:35,709 - INFO - Total Trades Today:    0
+2026-02-04 10:17:35,710 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:17:35,710 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:17:35,710 - INFO - ================================================================================
+2026-02-04 10:17:35,710 - INFO - Next scan in 60 seconds...
+2026-02-04 10:18:35,713 - INFO - ================================================================================
+2026-02-04 10:18:35,719 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:18:35,721 - INFO - Date: 04-02-2026 10:18:35
+2026-02-04 10:18:35,721 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:18:35,727 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:18:35,732 - INFO - ================================================================================
+2026-02-04 10:18:35,742 - INFO - Scanning 101 symbols...
+2026-02-04 10:18:57,657 - INFO - ================================================================================
+2026-02-04 10:18:57,659 - INFO - SCAN SUMMARY
+2026-02-04 10:18:57,659 - INFO - ================================================================================
+2026-02-04 10:18:57,661 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:18:57,663 - INFO - Signals Found:         0
+2026-02-04 10:18:57,663 - INFO - New Trades Executed:   0
+2026-02-04 10:18:57,663 - INFO - Active Positions:      0
+2026-02-04 10:18:57,663 - INFO - Total Trades Today:    0
+2026-02-04 10:18:57,663 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:18:57,663 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:18:57,667 - INFO - ================================================================================
+2026-02-04 10:18:57,667 - INFO - Next scan in 60 seconds...
+2026-02-04 10:19:57,669 - INFO - ================================================================================
+2026-02-04 10:19:57,669 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:19:57,669 - INFO - Date: 04-02-2026 10:19:57
+2026-02-04 10:19:57,669 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:19:57,669 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:19:57,669 - INFO - ================================================================================
+2026-02-04 10:19:57,669 - INFO - Scanning 101 symbols...
+2026-02-04 10:20:15,522 - INFO - ================================================================================
+2026-02-04 10:20:15,522 - INFO - SCAN SUMMARY
+2026-02-04 10:20:15,522 - INFO - ================================================================================
+2026-02-04 10:20:15,522 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:20:15,526 - INFO - Signals Found:         0
+2026-02-04 10:20:15,526 - INFO - New Trades Executed:   0
+2026-02-04 10:20:15,527 - INFO - Active Positions:      0
+2026-02-04 10:20:15,527 - INFO - Total Trades Today:    0
+2026-02-04 10:20:15,528 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:20:15,529 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:20:15,529 - INFO - ================================================================================
+2026-02-04 10:20:15,529 - INFO - Next scan in 60 seconds...
+2026-02-04 10:21:15,532 - INFO - ================================================================================
+2026-02-04 10:21:15,532 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:21:15,534 - INFO - Date: 04-02-2026 10:21:15
+2026-02-04 10:21:15,534 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:21:15,535 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:21:15,535 - INFO - ================================================================================
+2026-02-04 10:21:15,535 - INFO - Scanning 101 symbols...
+2026-02-04 10:21:32,382 - WARNING - MTF: ALKEM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:21:32,440 - INFO - ❌ MTF: ALKEM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:21:33,609 - INFO - ================================================================================
+2026-02-04 10:21:33,610 - INFO - SCAN SUMMARY
+2026-02-04 10:21:33,612 - INFO - ================================================================================
+2026-02-04 10:21:33,613 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:21:33,615 - INFO - Signals Found:         0
+2026-02-04 10:21:33,615 - INFO - New Trades Executed:   0
+2026-02-04 10:21:33,617 - INFO - Active Positions:      0
+2026-02-04 10:21:33,617 - INFO - Total Trades Today:    0
+2026-02-04 10:21:33,617 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:21:33,620 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:21:33,620 - INFO - ================================================================================
+2026-02-04 10:21:33,620 - INFO - Next scan in 60 seconds...
+2026-02-04 10:22:33,623 - INFO - ================================================================================
+2026-02-04 10:22:33,623 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:22:33,623 - INFO - Date: 04-02-2026 10:22:33
+2026-02-04 10:22:33,623 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:22:33,623 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:22:33,623 - INFO - ================================================================================
+2026-02-04 10:22:33,623 - INFO - Scanning 101 symbols...
+2026-02-04 10:22:50,077 - WARNING - MTF: ALKEM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:22:50,127 - INFO - ❌ MTF: ALKEM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:22:51,274 - INFO - ================================================================================
+2026-02-04 10:22:51,274 - INFO - SCAN SUMMARY
+2026-02-04 10:22:51,274 - INFO - ================================================================================
+2026-02-04 10:22:51,283 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:22:51,283 - INFO - Signals Found:         0
+2026-02-04 10:22:51,283 - INFO - New Trades Executed:   0
+2026-02-04 10:22:51,283 - INFO - Active Positions:      0
+2026-02-04 10:22:51,284 - INFO - Total Trades Today:    0
+2026-02-04 10:22:51,284 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:22:51,284 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:22:51,284 - INFO - ================================================================================
+2026-02-04 10:22:51,284 - INFO - Next scan in 60 seconds...
+2026-02-04 10:23:51,287 - INFO - ================================================================================
+2026-02-04 10:23:51,287 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:23:51,287 - INFO - Date: 04-02-2026 10:23:51
+2026-02-04 10:23:51,287 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:23:51,287 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:23:51,287 - INFO - ================================================================================
+2026-02-04 10:23:51,287 - INFO - Scanning 101 symbols...
+2026-02-04 10:24:07,824 - WARNING - MTF: ALKEM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:24:07,876 - INFO - ❌ MTF: ALKEM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:24:08,811 - INFO - ================================================================================
+2026-02-04 10:24:08,812 - INFO - SCAN SUMMARY
+2026-02-04 10:24:08,812 - INFO - ================================================================================
+2026-02-04 10:24:08,813 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:24:08,813 - INFO - Signals Found:         0
+2026-02-04 10:24:08,813 - INFO - New Trades Executed:   0
+2026-02-04 10:24:08,813 - INFO - Active Positions:      0
+2026-02-04 10:24:08,815 - INFO - Total Trades Today:    0
+2026-02-04 10:24:08,815 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:24:08,815 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:24:08,816 - INFO - ================================================================================
+2026-02-04 10:24:08,816 - INFO - Next scan in 60 seconds...
+2026-02-04 10:25:08,818 - INFO - ================================================================================
+2026-02-04 10:25:08,818 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:25:08,820 - INFO - Date: 04-02-2026 10:25:08
+2026-02-04 10:25:08,821 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:25:08,822 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:25:08,823 - INFO - ================================================================================
+2026-02-04 10:25:08,825 - INFO - Scanning 101 symbols...
+2026-02-04 10:25:25,603 - WARNING - MTF: ALKEM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:25:25,644 - INFO - ❌ MTF: ALKEM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:25:26,681 - INFO - ================================================================================
+2026-02-04 10:25:26,681 - INFO - SCAN SUMMARY
+2026-02-04 10:25:26,681 - INFO - ================================================================================
+2026-02-04 10:25:26,681 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:25:26,681 - INFO - Signals Found:         0
+2026-02-04 10:25:26,681 - INFO - New Trades Executed:   0
+2026-02-04 10:25:26,681 - INFO - Active Positions:      0
+2026-02-04 10:25:26,681 - INFO - Total Trades Today:    0
+2026-02-04 10:25:26,681 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:25:26,681 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:25:26,681 - INFO - ================================================================================
+2026-02-04 10:25:26,686 - INFO - Next scan in 60 seconds...
+2026-02-04 10:26:26,687 - INFO - ================================================================================
+2026-02-04 10:26:26,687 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:26:26,687 - INFO - Date: 04-02-2026 10:26:26
+2026-02-04 10:26:26,687 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:26:26,687 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:26:26,690 - INFO - ================================================================================
+2026-02-04 10:26:26,690 - INFO - Scanning 101 symbols...
+2026-02-04 10:26:47,764 - INFO - ================================================================================
+2026-02-04 10:26:47,764 - INFO - SCAN SUMMARY
+2026-02-04 10:26:47,766 - INFO - ================================================================================
+2026-02-04 10:26:47,766 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:26:47,766 - INFO - Signals Found:         0
+2026-02-04 10:26:47,768 - INFO - New Trades Executed:   0
+2026-02-04 10:26:47,768 - INFO - Active Positions:      0
+2026-02-04 10:26:47,768 - INFO - Total Trades Today:    0
+2026-02-04 10:26:47,768 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:26:47,768 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:26:47,768 - INFO - ================================================================================
+2026-02-04 10:26:47,768 - INFO - Next scan in 60 seconds...
+2026-02-04 10:27:47,772 - INFO - ================================================================================
+2026-02-04 10:27:47,772 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:27:47,773 - INFO - Date: 04-02-2026 10:27:47
+2026-02-04 10:27:47,773 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:27:47,773 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:27:47,773 - INFO - ================================================================================
+2026-02-04 10:27:47,775 - INFO - Scanning 101 symbols...
+2026-02-04 10:28:09,233 - INFO - ================================================================================
+2026-02-04 10:28:09,233 - INFO - SCAN SUMMARY
+2026-02-04 10:28:09,235 - INFO - ================================================================================
+2026-02-04 10:28:09,237 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:28:09,238 - INFO - Signals Found:         0
+2026-02-04 10:28:09,241 - INFO - New Trades Executed:   0
+2026-02-04 10:28:09,243 - INFO - Active Positions:      0
+2026-02-04 10:28:09,243 - INFO - Total Trades Today:    0
+2026-02-04 10:28:09,244 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:28:09,244 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:28:09,245 - INFO - ================================================================================
+2026-02-04 10:28:09,246 - INFO - Next scan in 60 seconds...
+2026-02-04 10:29:09,249 - INFO - ================================================================================
+2026-02-04 10:29:09,250 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:29:09,251 - INFO - Date: 04-02-2026 10:29:09
+2026-02-04 10:29:09,251 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:29:09,253 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:29:09,253 - INFO - ================================================================================
+2026-02-04 10:29:09,254 - INFO - Scanning 101 symbols...
+2026-02-04 10:29:27,987 - INFO - ================================================================================
+2026-02-04 10:29:27,988 - INFO - SCAN SUMMARY
+2026-02-04 10:29:27,988 - INFO - ================================================================================
+2026-02-04 10:29:27,988 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:29:27,991 - INFO - Signals Found:         0
+2026-02-04 10:29:27,991 - INFO - New Trades Executed:   0
+2026-02-04 10:29:27,991 - INFO - Active Positions:      0
+2026-02-04 10:29:27,991 - INFO - Total Trades Today:    0
+2026-02-04 10:29:27,991 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:29:27,991 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:29:27,994 - INFO - ================================================================================
+2026-02-04 10:29:27,995 - INFO - Next scan in 60 seconds...
+2026-02-04 10:30:27,996 - INFO - ================================================================================
+2026-02-04 10:30:27,997 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:30:27,998 - INFO - Date: 04-02-2026 10:30:27
+2026-02-04 10:30:27,998 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:30:27,999 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:30:27,999 - INFO - ================================================================================
+2026-02-04 10:30:27,999 - INFO - Scanning 101 symbols...
+2026-02-04 10:30:49,817 - WARNING - MTF: TORNTPHARM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:30:49,968 - INFO - ❌ MTF: TORNTPHARM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:30:52,381 - WARNING - MTF: ALKEM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:30:52,444 - INFO - ❌ MTF: ALKEM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:30:53,692 - INFO - ================================================================================
+2026-02-04 10:30:53,692 - INFO - SCAN SUMMARY
+2026-02-04 10:30:53,693 - INFO - ================================================================================
+2026-02-04 10:30:53,693 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:30:53,693 - INFO - Signals Found:         0
+2026-02-04 10:30:53,693 - INFO - New Trades Executed:   0
+2026-02-04 10:30:53,693 - INFO - Active Positions:      0
+2026-02-04 10:30:53,696 - INFO - Total Trades Today:    0
+2026-02-04 10:30:53,696 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:30:53,696 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:30:53,699 - INFO - ================================================================================
+2026-02-04 10:30:53,701 - INFO - Next scan in 60 seconds...
+2026-02-04 10:31:53,702 - INFO - ================================================================================
+2026-02-04 10:31:53,702 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:31:53,702 - INFO - Date: 04-02-2026 10:31:53
+2026-02-04 10:31:53,702 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:31:53,702 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:31:53,702 - INFO - ================================================================================
+2026-02-04 10:31:53,705 - INFO - Scanning 101 symbols...
+2026-02-04 10:32:10,023 - WARNING - MTF: TORNTPHARM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:32:10,068 - INFO - ❌ MTF: TORNTPHARM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:32:11,764 - WARNING - MTF: ALKEM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:32:11,805 - INFO - ❌ MTF: ALKEM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:32:12,830 - INFO - ================================================================================
+2026-02-04 10:32:12,830 - INFO - SCAN SUMMARY
+2026-02-04 10:32:12,830 - INFO - ================================================================================
+2026-02-04 10:32:12,830 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:32:12,830 - INFO - Signals Found:         0
+2026-02-04 10:32:12,830 - INFO - New Trades Executed:   0
+2026-02-04 10:32:12,830 - INFO - Active Positions:      0
+2026-02-04 10:32:12,830 - INFO - Total Trades Today:    0
+2026-02-04 10:32:12,830 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:32:12,830 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:32:12,830 - INFO - ================================================================================
+2026-02-04 10:32:12,830 - INFO - Next scan in 60 seconds...
+2026-02-04 10:33:12,839 - INFO - ================================================================================
+2026-02-04 10:33:12,840 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:33:12,840 - INFO - Date: 04-02-2026 10:33:12
+2026-02-04 10:33:12,840 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:33:12,840 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:33:12,844 - INFO - ================================================================================
+2026-02-04 10:33:12,844 - INFO - Scanning 101 symbols...
+2026-02-04 10:33:28,896 - WARNING - MTF: TORNTPHARM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:33:28,945 - INFO - ❌ MTF: TORNTPHARM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:33:30,952 - WARNING - MTF: ALKEM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:33:31,000 - INFO - ❌ MTF: ALKEM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:33:32,089 - INFO - ================================================================================
+2026-02-04 10:33:32,090 - INFO - SCAN SUMMARY
+2026-02-04 10:33:32,090 - INFO - ================================================================================
+2026-02-04 10:33:32,091 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:33:32,092 - INFO - Signals Found:         0
+2026-02-04 10:33:32,092 - INFO - New Trades Executed:   0
+2026-02-04 10:33:32,092 - INFO - Active Positions:      0
+2026-02-04 10:33:32,093 - INFO - Total Trades Today:    0
+2026-02-04 10:33:32,093 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:33:32,093 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:33:32,095 - INFO - ================================================================================
+2026-02-04 10:33:32,095 - INFO - Next scan in 60 seconds...
+2026-02-04 10:34:32,098 - INFO - ================================================================================
+2026-02-04 10:34:32,098 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:34:32,099 - INFO - Date: 04-02-2026 10:34:32
+2026-02-04 10:34:32,099 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:34:32,099 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:34:32,101 - INFO - ================================================================================
+2026-02-04 10:34:32,101 - INFO - Scanning 101 symbols...
+2026-02-04 10:34:47,933 - WARNING - MTF: TORNTPHARM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:34:47,991 - INFO - ❌ MTF: TORNTPHARM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:34:49,896 - WARNING - MTF: ALKEM 15m - ADX not calculated or zero (0.0), skipping validation
+2026-02-04 10:34:49,944 - INFO - ❌ MTF: ALKEM SELL signal rejected - HTF not aligned (0/1)
+2026-02-04 10:34:51,117 - INFO - ================================================================================
+2026-02-04 10:34:51,118 - INFO - SCAN SUMMARY
+2026-02-04 10:34:51,118 - INFO - ================================================================================
+2026-02-04 10:34:51,119 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:34:51,120 - INFO - Signals Found:         0
+2026-02-04 10:34:51,120 - INFO - New Trades Executed:   0
+2026-02-04 10:34:51,120 - INFO - Active Positions:      0
+2026-02-04 10:34:51,122 - INFO - Total Trades Today:    0
+2026-02-04 10:34:51,122 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:34:51,123 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:34:51,124 - INFO - ================================================================================
+2026-02-04 10:34:51,124 - INFO - Next scan in 60 seconds...
+2026-02-04 10:35:51,126 - INFO - ================================================================================
+2026-02-04 10:35:51,127 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:35:51,128 - INFO - Date: 04-02-2026 10:35:51
+2026-02-04 10:35:51,128 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:35:51,129 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:35:51,129 - INFO - ================================================================================
+2026-02-04 10:35:51,129 - INFO - Scanning 101 symbols...
+2026-02-04 10:36:13,337 - INFO - ================================================================================
+2026-02-04 10:36:13,337 - INFO - SCAN SUMMARY
+2026-02-04 10:36:13,337 - INFO - ================================================================================
+2026-02-04 10:36:13,337 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:36:13,339 - INFO - Signals Found:         0
+2026-02-04 10:36:13,339 - INFO - New Trades Executed:   0
+2026-02-04 10:36:13,339 - INFO - Active Positions:      0
+2026-02-04 10:36:13,339 - INFO - Total Trades Today:    0
+2026-02-04 10:36:13,341 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:36:13,341 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:36:13,341 - INFO - ================================================================================
+2026-02-04 10:36:13,341 - INFO - Next scan in 60 seconds...
+2026-02-04 10:37:13,343 - INFO - ================================================================================
+2026-02-04 10:37:13,343 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:37:13,343 - INFO - Date: 04-02-2026 10:37:13
+2026-02-04 10:37:13,343 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:37:13,343 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:37:13,345 - INFO - ================================================================================
+2026-02-04 10:37:13,345 - INFO - Scanning 101 symbols...
+2026-02-04 10:37:27,985 - INFO - ================================================================================
+2026-02-04 10:37:27,987 - INFO - SCAN SUMMARY
+2026-02-04 10:37:27,987 - INFO - ================================================================================
+2026-02-04 10:37:27,987 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:37:27,987 - INFO - Signals Found:         0
+2026-02-04 10:37:27,989 - INFO - New Trades Executed:   0
+2026-02-04 10:37:27,989 - INFO - Active Positions:      0
+2026-02-04 10:37:27,989 - INFO - Total Trades Today:    0
+2026-02-04 10:37:27,989 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:37:27,990 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:37:27,990 - INFO - ================================================================================
+2026-02-04 10:37:27,990 - INFO - Next scan in 60 seconds...
+2026-02-04 10:38:27,992 - INFO - ================================================================================
+2026-02-04 10:38:27,992 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:38:27,992 - INFO - Date: 04-02-2026 10:38:27
+2026-02-04 10:38:27,992 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:38:27,995 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:38:27,995 - INFO - ================================================================================
+2026-02-04 10:38:27,997 - INFO - Scanning 101 symbols...
+2026-02-04 10:38:43,589 - INFO - ================================================================================
+2026-02-04 10:38:43,589 - INFO - SCAN SUMMARY
+2026-02-04 10:38:43,589 - INFO - ================================================================================
+2026-02-04 10:38:43,589 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:38:43,589 - INFO - Signals Found:         0
+2026-02-04 10:38:43,589 - INFO - New Trades Executed:   0
+2026-02-04 10:38:43,589 - INFO - Active Positions:      0
+2026-02-04 10:38:43,589 - INFO - Total Trades Today:    0
+2026-02-04 10:38:43,589 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:38:43,589 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:38:43,589 - INFO - ================================================================================
+2026-02-04 10:38:43,589 - INFO - Next scan in 60 seconds...
+2026-02-04 10:39:43,595 - INFO - ================================================================================
+2026-02-04 10:39:43,595 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:39:43,595 - INFO - Date: 04-02-2026 10:39:43
+2026-02-04 10:39:43,595 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:39:43,597 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:39:43,597 - INFO - ================================================================================
+2026-02-04 10:39:43,598 - INFO - Scanning 101 symbols...
+2026-02-04 10:40:02,287 - INFO - ================================================================================
+2026-02-04 10:40:02,287 - INFO - SCAN SUMMARY
+2026-02-04 10:40:02,287 - INFO - ================================================================================
+2026-02-04 10:40:02,287 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:40:02,287 - INFO - Signals Found:         0
+2026-02-04 10:40:02,289 - INFO - New Trades Executed:   0
+2026-02-04 10:40:02,289 - INFO - Active Positions:      0
+2026-02-04 10:40:02,289 - INFO - Total Trades Today:    0
+2026-02-04 10:40:02,289 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:40:02,291 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:40:02,291 - INFO - ================================================================================
+2026-02-04 10:40:02,291 - INFO - Next scan in 60 seconds...
+2026-02-04 10:41:02,294 - INFO - ================================================================================
+2026-02-04 10:41:02,294 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:41:02,294 - INFO - Date: 04-02-2026 10:41:02
+2026-02-04 10:41:02,294 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:41:02,294 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:41:02,294 - INFO - ================================================================================
+2026-02-04 10:41:02,294 - INFO - Scanning 101 symbols...
+2026-02-04 10:41:23,765 - INFO - ================================================================================
+2026-02-04 10:41:23,765 - INFO - SCAN SUMMARY
+2026-02-04 10:41:23,767 - INFO - ================================================================================
+2026-02-04 10:41:23,767 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:41:23,767 - INFO - Signals Found:         0
+2026-02-04 10:41:23,769 - INFO - New Trades Executed:   0
+2026-02-04 10:41:23,769 - INFO - Active Positions:      0
+2026-02-04 10:41:23,769 - INFO - Total Trades Today:    0
+2026-02-04 10:41:23,769 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:41:23,769 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:41:23,771 - INFO - ================================================================================
+2026-02-04 10:41:23,771 - INFO - Next scan in 60 seconds...
+2026-02-04 10:42:23,772 - INFO - ================================================================================
+2026-02-04 10:42:23,773 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:42:23,773 - INFO - Date: 04-02-2026 10:42:23
+2026-02-04 10:42:23,774 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:42:23,774 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:42:23,774 - INFO - ================================================================================
+2026-02-04 10:42:23,775 - INFO - Scanning 101 symbols...
+2026-02-04 10:42:41,719 - INFO - ================================================================================
+2026-02-04 10:42:41,721 - INFO - SCAN SUMMARY
+2026-02-04 10:42:41,721 - INFO - ================================================================================
+2026-02-04 10:42:41,721 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:42:41,721 - INFO - Signals Found:         0
+2026-02-04 10:42:41,721 - INFO - New Trades Executed:   0
+2026-02-04 10:42:41,721 - INFO - Active Positions:      0
+2026-02-04 10:42:41,723 - INFO - Total Trades Today:    0
+2026-02-04 10:42:41,724 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:42:41,725 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:42:41,725 - INFO - ================================================================================
+2026-02-04 10:42:41,726 - INFO - Next scan in 60 seconds...
+2026-02-04 10:43:41,727 - INFO - ================================================================================
+2026-02-04 10:43:41,727 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:43:41,727 - INFO - Date: 04-02-2026 10:43:41
+2026-02-04 10:43:41,727 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:43:41,729 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:43:41,729 - INFO - ================================================================================
+2026-02-04 10:43:41,731 - INFO - Scanning 101 symbols...
+2026-02-04 10:43:58,052 - INFO - ================================================================================
+2026-02-04 10:43:58,052 - INFO - SCAN SUMMARY
+2026-02-04 10:43:58,054 - INFO - ================================================================================
+2026-02-04 10:43:58,054 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:43:58,054 - INFO - Signals Found:         0
+2026-02-04 10:43:58,054 - INFO - New Trades Executed:   0
+2026-02-04 10:43:58,054 - INFO - Active Positions:      0
+2026-02-04 10:43:58,054 - INFO - Total Trades Today:    0
+2026-02-04 10:43:58,054 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:43:58,054 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:43:58,054 - INFO - ================================================================================
+2026-02-04 10:43:58,054 - INFO - Next scan in 60 seconds...
+2026-02-04 10:44:58,059 - INFO - ================================================================================
+2026-02-04 10:44:58,059 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:44:58,060 - INFO - Date: 04-02-2026 10:44:58
+2026-02-04 10:44:58,060 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:44:58,060 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:44:58,060 - INFO - ================================================================================
+2026-02-04 10:44:58,060 - INFO - Scanning 101 symbols...
+2026-02-04 10:45:13,639 - INFO - ================================================================================
+2026-02-04 10:45:13,639 - INFO - SCAN SUMMARY
+2026-02-04 10:45:13,639 - INFO - ================================================================================
+2026-02-04 10:45:13,639 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:45:13,639 - INFO - Signals Found:         0
+2026-02-04 10:45:13,639 - INFO - New Trades Executed:   0
+2026-02-04 10:45:13,643 - INFO - Active Positions:      0
+2026-02-04 10:45:13,643 - INFO - Total Trades Today:    0
+2026-02-04 10:45:13,643 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:45:13,643 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:45:13,643 - INFO - ================================================================================
+2026-02-04 10:45:13,645 - INFO - Next scan in 60 seconds...
+2026-02-04 10:46:13,645 - INFO - ================================================================================
+2026-02-04 10:46:13,645 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:46:13,645 - INFO - Date: 04-02-2026 10:46:13
+2026-02-04 10:46:13,645 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:46:13,647 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:46:13,647 - INFO - ================================================================================
+2026-02-04 10:46:13,647 - INFO - Scanning 101 symbols...
+2026-02-04 10:46:29,720 - INFO - ================================================================================
+2026-02-04 10:46:29,720 - INFO - SCAN SUMMARY
+2026-02-04 10:46:29,721 - INFO - ================================================================================
+2026-02-04 10:46:29,721 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:46:29,722 - INFO - Signals Found:         0
+2026-02-04 10:46:29,722 - INFO - New Trades Executed:   0
+2026-02-04 10:46:29,722 - INFO - Active Positions:      0
+2026-02-04 10:46:29,722 - INFO - Total Trades Today:    0
+2026-02-04 10:46:29,722 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:46:29,724 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:46:29,724 - INFO - ================================================================================
+2026-02-04 10:46:29,724 - INFO - Next scan in 60 seconds...
+2026-02-04 10:47:29,726 - INFO - ================================================================================
+2026-02-04 10:47:29,726 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:47:29,727 - INFO - Date: 04-02-2026 10:47:29
+2026-02-04 10:47:29,728 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:47:29,728 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:47:29,728 - INFO - ================================================================================
+2026-02-04 10:47:29,729 - INFO - Scanning 101 symbols...
+2026-02-04 10:47:46,159 - INFO - ================================================================================
+2026-02-04 10:47:46,159 - INFO - SCAN SUMMARY
+2026-02-04 10:47:46,159 - INFO - ================================================================================
+2026-02-04 10:47:46,159 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:47:46,159 - INFO - Signals Found:         0
+2026-02-04 10:47:46,159 - INFO - New Trades Executed:   0
+2026-02-04 10:47:46,159 - INFO - Active Positions:      0
+2026-02-04 10:47:46,159 - INFO - Total Trades Today:    0
+2026-02-04 10:47:46,159 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:47:46,159 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:47:46,159 - INFO - ================================================================================
+2026-02-04 10:47:46,164 - INFO - Next scan in 60 seconds...
+2026-02-04 10:48:46,166 - INFO - ================================================================================
+2026-02-04 10:48:46,166 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:48:46,166 - INFO - Date: 04-02-2026 10:48:46
+2026-02-04 10:48:46,166 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:48:46,166 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:48:46,166 - INFO - ================================================================================
+2026-02-04 10:48:46,169 - INFO - Scanning 101 symbols...
+2026-02-04 10:49:03,182 - INFO - ================================================================================
+2026-02-04 10:49:03,186 - INFO - SCAN SUMMARY
+2026-02-04 10:49:03,187 - INFO - ================================================================================
+2026-02-04 10:49:03,191 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:49:03,193 - INFO - Signals Found:         0
+2026-02-04 10:49:03,193 - INFO - New Trades Executed:   0
+2026-02-04 10:49:03,194 - INFO - Active Positions:      0
+2026-02-04 10:49:03,201 - INFO - Total Trades Today:    0
+2026-02-04 10:49:03,203 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:49:03,204 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:49:03,206 - INFO - ================================================================================
+2026-02-04 10:49:03,206 - INFO - Next scan in 60 seconds...
+2026-02-04 10:50:03,207 - INFO - ================================================================================
+2026-02-04 10:50:03,207 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:50:03,207 - INFO - Date: 04-02-2026 10:50:03
+2026-02-04 10:50:03,207 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:50:03,209 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:50:03,209 - INFO - ================================================================================
+2026-02-04 10:50:03,209 - INFO - Scanning 101 symbols...
+2026-02-04 10:50:19,153 - INFO - ================================================================================
+2026-02-04 10:50:19,153 - INFO - SCAN SUMMARY
+2026-02-04 10:50:19,153 - INFO - ================================================================================
+2026-02-04 10:50:19,155 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:50:19,155 - INFO - Signals Found:         0
+2026-02-04 10:50:19,155 - INFO - New Trades Executed:   0
+2026-02-04 10:50:19,155 - INFO - Active Positions:      0
+2026-02-04 10:50:19,155 - INFO - Total Trades Today:    0
+2026-02-04 10:50:19,157 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:50:19,157 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:50:19,158 - INFO - ================================================================================
+2026-02-04 10:50:19,158 - INFO - Next scan in 60 seconds...
+2026-02-04 10:51:19,159 - INFO - ================================================================================
+2026-02-04 10:51:19,160 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:51:19,160 - INFO - Date: 04-02-2026 10:51:19
+2026-02-04 10:51:19,162 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:51:19,162 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:51:19,162 - INFO - ================================================================================
+2026-02-04 10:51:19,162 - INFO - Scanning 101 symbols...
+2026-02-04 10:51:38,029 - INFO - ================================================================================
+2026-02-04 10:51:38,029 - INFO - SCAN SUMMARY
+2026-02-04 10:51:38,031 - INFO - ================================================================================
+2026-02-04 10:51:38,032 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:51:38,032 - INFO - Signals Found:         0
+2026-02-04 10:51:38,032 - INFO - New Trades Executed:   0
+2026-02-04 10:51:38,032 - INFO - Active Positions:      0
+2026-02-04 10:51:38,032 - INFO - Total Trades Today:    0
+2026-02-04 10:51:38,032 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:51:38,032 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:51:38,032 - INFO - ================================================================================
+2026-02-04 10:51:38,038 - INFO - Next scan in 60 seconds...
+2026-02-04 10:52:38,041 - INFO - ================================================================================
+2026-02-04 10:52:38,041 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:52:38,042 - INFO - Date: 04-02-2026 10:52:38
+2026-02-04 10:52:38,042 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:52:38,043 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:52:38,043 - INFO - ================================================================================
+2026-02-04 10:52:38,044 - INFO - Scanning 101 symbols...
+2026-02-04 10:52:56,898 - INFO - ================================================================================
+2026-02-04 10:52:56,900 - INFO - SCAN SUMMARY
+2026-02-04 10:52:56,900 - INFO - ================================================================================
+2026-02-04 10:52:56,900 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:52:56,900 - INFO - Signals Found:         0
+2026-02-04 10:52:56,900 - INFO - New Trades Executed:   0
+2026-02-04 10:52:56,900 - INFO - Active Positions:      0
+2026-02-04 10:52:56,900 - INFO - Total Trades Today:    0
+2026-02-04 10:52:56,903 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:52:56,903 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:52:56,903 - INFO - ================================================================================
+2026-02-04 10:52:56,903 - INFO - Next scan in 60 seconds...
+2026-02-04 10:53:56,905 - INFO - ================================================================================
+2026-02-04 10:53:56,905 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:53:56,905 - INFO - Date: 04-02-2026 10:53:56
+2026-02-04 10:53:56,905 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:53:56,908 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:53:56,908 - INFO - ================================================================================
+2026-02-04 10:53:56,909 - INFO - Scanning 101 symbols...
+2026-02-04 10:54:13,886 - INFO - ================================================================================
+2026-02-04 10:54:13,886 - INFO - SCAN SUMMARY
+2026-02-04 10:54:13,888 - INFO - ================================================================================
+2026-02-04 10:54:13,888 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:54:13,888 - INFO - Signals Found:         0
+2026-02-04 10:54:13,889 - INFO - New Trades Executed:   0
+2026-02-04 10:54:13,889 - INFO - Active Positions:      0
+2026-02-04 10:54:13,889 - INFO - Total Trades Today:    0
+2026-02-04 10:54:13,889 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:54:13,890 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:54:13,891 - INFO - ================================================================================
+2026-02-04 10:54:13,892 - INFO - Next scan in 60 seconds...
+2026-02-04 10:55:13,892 - INFO - ================================================================================
+2026-02-04 10:55:13,892 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:55:13,892 - INFO - Date: 04-02-2026 10:55:13
+2026-02-04 10:55:13,894 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:55:13,894 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:55:13,894 - INFO - ================================================================================
+2026-02-04 10:55:13,896 - INFO - Scanning 101 symbols...
+2026-02-04 10:55:31,168 - INFO - ================================================================================
+2026-02-04 10:55:31,169 - INFO - SCAN SUMMARY
+2026-02-04 10:55:31,170 - INFO - ================================================================================
+2026-02-04 10:55:31,172 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:55:31,173 - INFO - Signals Found:         0
+2026-02-04 10:55:31,175 - INFO - New Trades Executed:   0
+2026-02-04 10:55:31,176 - INFO - Active Positions:      0
+2026-02-04 10:55:31,183 - INFO - Total Trades Today:    0
+2026-02-04 10:55:31,184 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:55:31,185 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:55:31,186 - INFO - ================================================================================
+2026-02-04 10:55:31,187 - INFO - Next scan in 60 seconds...
+2026-02-04 10:56:31,188 - INFO - ================================================================================
+2026-02-04 10:56:31,189 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:56:31,190 - INFO - Date: 04-02-2026 10:56:31
+2026-02-04 10:56:31,190 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:56:31,190 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:56:31,191 - INFO - ================================================================================
+2026-02-04 10:56:31,191 - INFO - Scanning 101 symbols...
+2026-02-04 10:56:49,722 - INFO - ================================================================================
+2026-02-04 10:56:49,723 - INFO - SCAN SUMMARY
+2026-02-04 10:56:49,725 - INFO - ================================================================================
+2026-02-04 10:56:49,725 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:56:49,726 - INFO - Signals Found:         0
+2026-02-04 10:56:49,727 - INFO - New Trades Executed:   0
+2026-02-04 10:56:49,727 - INFO - Active Positions:      0
+2026-02-04 10:56:49,728 - INFO - Total Trades Today:    0
+2026-02-04 10:56:49,728 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:56:49,728 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:56:49,729 - INFO - ================================================================================
+2026-02-04 10:56:49,730 - INFO - Next scan in 60 seconds...
+2026-02-04 10:57:49,732 - INFO - ================================================================================
+2026-02-04 10:57:49,732 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:57:49,732 - INFO - Date: 04-02-2026 10:57:49
+2026-02-04 10:57:49,732 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:57:49,732 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:57:49,732 - INFO - ================================================================================
+2026-02-04 10:57:49,732 - INFO - Scanning 101 symbols...
+2026-02-04 10:58:05,496 - INFO - ================================================================================
+2026-02-04 10:58:05,498 - INFO - SCAN SUMMARY
+2026-02-04 10:58:05,498 - INFO - ================================================================================
+2026-02-04 10:58:05,500 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:58:05,500 - INFO - Signals Found:         0
+2026-02-04 10:58:05,500 - INFO - New Trades Executed:   0
+2026-02-04 10:58:05,500 - INFO - Active Positions:      0
+2026-02-04 10:58:05,501 - INFO - Total Trades Today:    0
+2026-02-04 10:58:05,501 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:58:05,502 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:58:05,502 - INFO - ================================================================================
+2026-02-04 10:58:05,502 - INFO - Next scan in 60 seconds...
+2026-02-04 10:59:05,503 - INFO - ================================================================================
+2026-02-04 10:59:05,504 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 10:59:05,505 - INFO - Date: 04-02-2026 10:59:05
+2026-02-04 10:59:05,506 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 10:59:05,507 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 10:59:05,508 - INFO - ================================================================================
+2026-02-04 10:59:05,510 - INFO - Scanning 101 symbols...
+2026-02-04 10:59:20,496 - INFO - ================================================================================
+2026-02-04 10:59:20,496 - INFO - SCAN SUMMARY
+2026-02-04 10:59:20,497 - INFO - ================================================================================
+2026-02-04 10:59:20,497 - INFO - Total Symbols Scanned: 101
+2026-02-04 10:59:20,498 - INFO - Signals Found:         0
+2026-02-04 10:59:20,499 - INFO - New Trades Executed:   0
+2026-02-04 10:59:20,499 - INFO - Active Positions:      0
+2026-02-04 10:59:20,500 - INFO - Total Trades Today:    0
+2026-02-04 10:59:20,500 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 10:59:20,502 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 10:59:20,502 - INFO - ================================================================================
+2026-02-04 10:59:20,503 - INFO - Next scan in 60 seconds...
+2026-02-04 11:00:20,504 - INFO - ================================================================================
+2026-02-04 11:00:20,504 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:00:20,505 - INFO - Date: 04-02-2026 11:00:20
+2026-02-04 11:00:20,506 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:00:20,506 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:00:20,506 - INFO - ================================================================================
+2026-02-04 11:00:20,506 - INFO - Scanning 101 symbols...
+2026-02-04 11:00:39,591 - INFO - ================================================================================
+2026-02-04 11:00:39,592 - INFO - SCAN SUMMARY
+2026-02-04 11:00:39,592 - INFO - ================================================================================
+2026-02-04 11:00:39,592 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:00:39,594 - INFO - Signals Found:         0
+2026-02-04 11:00:39,594 - INFO - New Trades Executed:   0
+2026-02-04 11:00:39,595 - INFO - Active Positions:      0
+2026-02-04 11:00:39,596 - INFO - Total Trades Today:    0
+2026-02-04 11:00:39,596 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:00:39,597 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:00:39,597 - INFO - ================================================================================
+2026-02-04 11:00:39,598 - INFO - Next scan in 60 seconds...
+2026-02-04 11:01:39,599 - INFO - ================================================================================
+2026-02-04 11:01:39,599 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:01:39,599 - INFO - Date: 04-02-2026 11:01:39
+2026-02-04 11:01:39,601 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:01:39,602 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:01:39,602 - INFO - ================================================================================
+2026-02-04 11:01:39,604 - INFO - Scanning 101 symbols...
+2026-02-04 11:02:01,569 - INFO - ================================================================================
+2026-02-04 11:02:01,569 - INFO - SCAN SUMMARY
+2026-02-04 11:02:01,569 - INFO - ================================================================================
+2026-02-04 11:02:01,569 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:02:01,569 - INFO - Signals Found:         0
+2026-02-04 11:02:01,571 - INFO - New Trades Executed:   0
+2026-02-04 11:02:01,571 - INFO - Active Positions:      0
+2026-02-04 11:02:01,571 - INFO - Total Trades Today:    0
+2026-02-04 11:02:01,572 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:02:01,572 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:02:01,572 - INFO - ================================================================================
+2026-02-04 11:02:01,572 - INFO - Next scan in 60 seconds...
+2026-02-04 11:03:01,574 - INFO - ================================================================================
+2026-02-04 11:03:01,575 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:03:01,576 - INFO - Date: 04-02-2026 11:03:01
+2026-02-04 11:03:01,576 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:03:01,576 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:03:01,577 - INFO - ================================================================================
+2026-02-04 11:03:01,577 - INFO - Scanning 101 symbols...
+2026-02-04 11:03:18,684 - INFO - ================================================================================
+2026-02-04 11:03:18,686 - INFO - SCAN SUMMARY
+2026-02-04 11:03:18,686 - INFO - ================================================================================
+2026-02-04 11:03:18,686 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:03:18,686 - INFO - Signals Found:         0
+2026-02-04 11:03:18,686 - INFO - New Trades Executed:   0
+2026-02-04 11:03:18,688 - INFO - Active Positions:      0
+2026-02-04 11:03:18,688 - INFO - Total Trades Today:    0
+2026-02-04 11:03:18,688 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:03:18,688 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:03:18,688 - INFO - ================================================================================
+2026-02-04 11:03:18,690 - INFO - Next scan in 60 seconds...
+2026-02-04 11:04:18,692 - INFO - ================================================================================
+2026-02-04 11:04:18,692 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:04:18,693 - INFO - Date: 04-02-2026 11:04:18
+2026-02-04 11:04:18,693 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:04:18,694 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:04:18,694 - INFO - ================================================================================
+2026-02-04 11:04:18,694 - INFO - Scanning 101 symbols...
+2026-02-04 11:04:35,012 - INFO - ================================================================================
+2026-02-04 11:04:35,019 - INFO - SCAN SUMMARY
+2026-02-04 11:04:35,019 - INFO - ================================================================================
+2026-02-04 11:04:35,019 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:04:35,019 - INFO - Signals Found:         0
+2026-02-04 11:04:35,019 - INFO - New Trades Executed:   0
+2026-02-04 11:04:35,022 - INFO - Active Positions:      0
+2026-02-04 11:04:35,022 - INFO - Total Trades Today:    0
+2026-02-04 11:04:35,022 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:04:35,022 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:04:35,022 - INFO - ================================================================================
+2026-02-04 11:04:35,022 - INFO - Next scan in 60 seconds...
+2026-02-04 11:05:35,025 - INFO - ================================================================================
+2026-02-04 11:05:35,025 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:05:35,026 - INFO - Date: 04-02-2026 11:05:35
+2026-02-04 11:05:35,026 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:05:35,026 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:05:35,028 - INFO - ================================================================================
+2026-02-04 11:05:35,028 - INFO - Scanning 101 symbols...
+2026-02-04 11:05:59,234 - INFO - ================================================================================
+2026-02-04 11:05:59,234 - INFO - SCAN SUMMARY
+2026-02-04 11:05:59,234 - INFO - ================================================================================
+2026-02-04 11:05:59,234 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:05:59,234 - INFO - Signals Found:         0
+2026-02-04 11:05:59,234 - INFO - New Trades Executed:   0
+2026-02-04 11:05:59,234 - INFO - Active Positions:      0
+2026-02-04 11:05:59,234 - INFO - Total Trades Today:    0
+2026-02-04 11:05:59,234 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:05:59,239 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:05:59,239 - INFO - ================================================================================
+2026-02-04 11:05:59,239 - INFO - Next scan in 60 seconds...
+2026-02-04 11:06:59,242 - INFO - ================================================================================
+2026-02-04 11:06:59,242 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:06:59,243 - INFO - Date: 04-02-2026 11:06:59
+2026-02-04 11:06:59,244 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:06:59,244 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:06:59,244 - INFO - ================================================================================
+2026-02-04 11:06:59,245 - INFO - Scanning 101 symbols...
+2026-02-04 11:07:15,526 - INFO - ================================================================================
+2026-02-04 11:07:15,526 - INFO - SCAN SUMMARY
+2026-02-04 11:07:15,526 - INFO - ================================================================================
+2026-02-04 11:07:15,528 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:07:15,528 - INFO - Signals Found:         0
+2026-02-04 11:07:15,529 - INFO - New Trades Executed:   0
+2026-02-04 11:07:15,530 - INFO - Active Positions:      0
+2026-02-04 11:07:15,530 - INFO - Total Trades Today:    0
+2026-02-04 11:07:15,530 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:07:15,530 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:07:15,530 - INFO - ================================================================================
+2026-02-04 11:07:15,530 - INFO - Next scan in 60 seconds...
+2026-02-04 11:08:15,534 - INFO - ================================================================================
+2026-02-04 11:08:15,534 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:08:15,534 - INFO - Date: 04-02-2026 11:08:15
+2026-02-04 11:08:15,536 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:08:15,536 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:08:15,536 - INFO - ================================================================================
+2026-02-04 11:08:15,536 - INFO - Scanning 101 symbols...
+2026-02-04 11:08:31,382 - INFO - ================================================================================
+2026-02-04 11:08:31,382 - INFO - SCAN SUMMARY
+2026-02-04 11:08:31,382 - INFO - ================================================================================
+2026-02-04 11:08:31,383 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:08:31,383 - INFO - Signals Found:         0
+2026-02-04 11:08:31,383 - INFO - New Trades Executed:   0
+2026-02-04 11:08:31,385 - INFO - Active Positions:      0
+2026-02-04 11:08:31,386 - INFO - Total Trades Today:    0
+2026-02-04 11:08:31,386 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:08:31,386 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:08:31,386 - INFO - ================================================================================
+2026-02-04 11:08:31,388 - INFO - Next scan in 60 seconds...
+2026-02-04 11:09:31,389 - INFO - ================================================================================
+2026-02-04 11:09:31,389 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:09:31,389 - INFO - Date: 04-02-2026 11:09:31
+2026-02-04 11:09:31,391 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:09:31,391 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:09:31,391 - INFO - ================================================================================
+2026-02-04 11:09:31,391 - INFO - Scanning 101 symbols...
+2026-02-04 11:09:48,532 - INFO - ================================================================================
+2026-02-04 11:09:48,532 - INFO - SCAN SUMMARY
+2026-02-04 11:09:48,532 - INFO - ================================================================================
+2026-02-04 11:09:48,532 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:09:48,532 - INFO - Signals Found:         0
+2026-02-04 11:09:48,532 - INFO - New Trades Executed:   0
+2026-02-04 11:09:48,532 - INFO - Active Positions:      0
+2026-02-04 11:09:48,532 - INFO - Total Trades Today:    0
+2026-02-04 11:09:48,532 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:09:48,537 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:09:48,537 - INFO - ================================================================================
+2026-02-04 11:09:48,537 - INFO - Next scan in 60 seconds...
+2026-02-04 11:10:48,539 - INFO - ================================================================================
+2026-02-04 11:10:48,539 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:10:48,539 - INFO - Date: 04-02-2026 11:10:48
+2026-02-04 11:10:48,539 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:10:48,539 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:10:48,539 - INFO - ================================================================================
+2026-02-04 11:10:48,539 - INFO - Scanning 101 symbols...
+2026-02-04 11:11:06,827 - INFO - ================================================================================
+2026-02-04 11:11:06,827 - INFO - SCAN SUMMARY
+2026-02-04 11:11:06,827 - INFO - ================================================================================
+2026-02-04 11:11:06,827 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:11:06,830 - INFO - Signals Found:         0
+2026-02-04 11:11:06,830 - INFO - New Trades Executed:   0
+2026-02-04 11:11:06,831 - INFO - Active Positions:      0
+2026-02-04 11:11:06,831 - INFO - Total Trades Today:    0
+2026-02-04 11:11:06,831 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:11:06,831 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:11:06,833 - INFO - ================================================================================
+2026-02-04 11:11:06,833 - INFO - Next scan in 60 seconds...
+2026-02-04 11:12:06,834 - INFO - ================================================================================
+2026-02-04 11:12:06,834 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:12:06,834 - INFO - Date: 04-02-2026 11:12:06
+2026-02-04 11:12:06,834 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:12:06,834 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:12:06,834 - INFO - ================================================================================
+2026-02-04 11:12:06,834 - INFO - Scanning 101 symbols...
+2026-02-04 11:12:21,584 - INFO - ================================================================================
+2026-02-04 11:12:21,584 - INFO - SCAN SUMMARY
+2026-02-04 11:12:21,586 - INFO - ================================================================================
+2026-02-04 11:12:21,586 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:12:21,586 - INFO - Signals Found:         0
+2026-02-04 11:12:21,588 - INFO - New Trades Executed:   0
+2026-02-04 11:12:21,588 - INFO - Active Positions:      0
+2026-02-04 11:12:21,588 - INFO - Total Trades Today:    0
+2026-02-04 11:12:21,588 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:12:21,590 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:12:21,590 - INFO - ================================================================================
+2026-02-04 11:12:21,592 - INFO - Next scan in 60 seconds...
+2026-02-04 11:13:21,593 - INFO - ================================================================================
+2026-02-04 11:13:21,593 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:13:21,593 - INFO - Date: 04-02-2026 11:13:21
+2026-02-04 11:13:21,593 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:13:21,593 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:13:21,593 - INFO - ================================================================================
+2026-02-04 11:13:21,593 - INFO - Scanning 101 symbols...
+2026-02-04 11:13:37,668 - INFO - ================================================================================
+2026-02-04 11:13:37,668 - INFO - SCAN SUMMARY
+2026-02-04 11:13:37,669 - INFO - ================================================================================
+2026-02-04 11:13:37,669 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:13:37,669 - INFO - Signals Found:         0
+2026-02-04 11:13:37,670 - INFO - New Trades Executed:   0
+2026-02-04 11:13:37,670 - INFO - Active Positions:      0
+2026-02-04 11:13:37,671 - INFO - Total Trades Today:    0
+2026-02-04 11:13:37,671 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:13:37,672 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:13:37,672 - INFO - ================================================================================
+2026-02-04 11:13:37,672 - INFO - Next scan in 60 seconds...
+2026-02-04 11:14:37,674 - INFO - ================================================================================
+2026-02-04 11:14:37,674 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:14:37,674 - INFO - Date: 04-02-2026 11:14:37
+2026-02-04 11:14:37,674 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:14:37,674 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:14:37,677 - INFO - ================================================================================
+2026-02-04 11:14:37,679 - INFO - Scanning 101 symbols...
+2026-02-04 11:14:55,753 - INFO - ================================================================================
+2026-02-04 11:14:55,754 - INFO - SCAN SUMMARY
+2026-02-04 11:14:55,754 - INFO - ================================================================================
+2026-02-04 11:14:55,754 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:14:55,754 - INFO - Signals Found:         0
+2026-02-04 11:14:55,754 - INFO - New Trades Executed:   0
+2026-02-04 11:14:55,754 - INFO - Active Positions:      0
+2026-02-04 11:14:55,754 - INFO - Total Trades Today:    0
+2026-02-04 11:14:55,754 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:14:55,754 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:14:55,754 - INFO - ================================================================================
+2026-02-04 11:14:55,754 - INFO - Next scan in 60 seconds...
+2026-02-04 11:15:55,761 - INFO - ================================================================================
+2026-02-04 11:15:55,762 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:15:55,764 - INFO - Date: 04-02-2026 11:15:55
+2026-02-04 11:15:55,765 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:15:55,765 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:15:55,767 - INFO - ================================================================================
+2026-02-04 11:15:55,768 - INFO - Scanning 101 symbols...
+2026-02-04 11:16:21,783 - INFO - ================================================================================
+2026-02-04 11:16:21,785 - INFO - SCAN SUMMARY
+2026-02-04 11:16:21,787 - INFO - ================================================================================
+2026-02-04 11:16:21,787 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:16:21,789 - INFO - Signals Found:         0
+2026-02-04 11:16:21,789 - INFO - New Trades Executed:   0
+2026-02-04 11:16:21,789 - INFO - Active Positions:      0
+2026-02-04 11:16:21,789 - INFO - Total Trades Today:    0
+2026-02-04 11:16:21,789 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:16:21,792 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:16:21,792 - INFO - ================================================================================
+2026-02-04 11:16:21,793 - INFO - Next scan in 60 seconds...
+2026-02-04 11:17:21,795 - INFO - ================================================================================
+2026-02-04 11:17:21,795 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:17:21,795 - INFO - Date: 04-02-2026 11:17:21
+2026-02-04 11:17:21,795 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:17:21,797 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:17:21,797 - INFO - ================================================================================
+2026-02-04 11:17:21,797 - INFO - Scanning 101 symbols...
+2026-02-04 11:17:39,669 - INFO - ================================================================================
+2026-02-04 11:17:39,669 - INFO - SCAN SUMMARY
+2026-02-04 11:17:39,669 - INFO - ================================================================================
+2026-02-04 11:17:39,669 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:17:39,669 - INFO - Signals Found:         0
+2026-02-04 11:17:39,669 - INFO - New Trades Executed:   0
+2026-02-04 11:17:39,669 - INFO - Active Positions:      0
+2026-02-04 11:17:39,669 - INFO - Total Trades Today:    0
+2026-02-04 11:17:39,669 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:17:39,669 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:17:39,669 - INFO - ================================================================================
+2026-02-04 11:17:39,669 - INFO - Next scan in 60 seconds...
+2026-02-04 11:18:39,676 - INFO - ================================================================================
+2026-02-04 11:18:39,676 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:18:39,676 - INFO - Date: 04-02-2026 11:18:39
+2026-02-04 11:18:39,676 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:18:39,676 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:18:39,676 - INFO - ================================================================================
+2026-02-04 11:18:39,676 - INFO - Scanning 101 symbols...
+2026-02-04 11:18:57,682 - INFO - ================================================================================
+2026-02-04 11:18:57,682 - INFO - SCAN SUMMARY
+2026-02-04 11:18:57,682 - INFO - ================================================================================
+2026-02-04 11:18:57,682 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:18:57,682 - INFO - Signals Found:         0
+2026-02-04 11:18:57,682 - INFO - New Trades Executed:   0
+2026-02-04 11:18:57,682 - INFO - Active Positions:      0
+2026-02-04 11:18:57,686 - INFO - Total Trades Today:    0
+2026-02-04 11:18:57,686 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:18:57,686 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:18:57,687 - INFO - ================================================================================
+2026-02-04 11:18:57,687 - INFO - Next scan in 60 seconds...
+2026-02-04 11:19:57,690 - INFO - ================================================================================
+2026-02-04 11:19:57,692 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:19:57,695 - INFO - Date: 04-02-2026 11:19:57
+2026-02-04 11:19:57,696 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:19:57,699 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:19:57,702 - INFO - ================================================================================
+2026-02-04 11:19:57,703 - INFO - Scanning 101 symbols...
+2026-02-04 11:20:14,821 - INFO - ================================================================================
+2026-02-04 11:20:14,822 - INFO - SCAN SUMMARY
+2026-02-04 11:20:14,822 - INFO - ================================================================================
+2026-02-04 11:20:14,822 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:20:14,822 - INFO - Signals Found:         0
+2026-02-04 11:20:14,822 - INFO - New Trades Executed:   0
+2026-02-04 11:20:14,822 - INFO - Active Positions:      0
+2026-02-04 11:20:14,822 - INFO - Total Trades Today:    0
+2026-02-04 11:20:14,822 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:20:14,822 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:20:14,822 - INFO - ================================================================================
+2026-02-04 11:20:14,822 - INFO - Next scan in 60 seconds...
+2026-02-04 11:21:14,827 - INFO - ================================================================================
+2026-02-04 11:21:14,829 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:21:14,833 - INFO - Date: 04-02-2026 11:21:14
+2026-02-04 11:21:14,834 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:21:14,837 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:21:14,839 - INFO - ================================================================================
+2026-02-04 11:21:14,841 - INFO - Scanning 101 symbols...
+2026-02-04 11:21:31,506 - INFO - ================================================================================
+2026-02-04 11:21:31,506 - INFO - SCAN SUMMARY
+2026-02-04 11:21:31,507 - INFO - ================================================================================
+2026-02-04 11:21:31,507 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:21:31,508 - INFO - Signals Found:         0
+2026-02-04 11:21:31,508 - INFO - New Trades Executed:   0
+2026-02-04 11:21:31,508 - INFO - Active Positions:      0
+2026-02-04 11:21:31,509 - INFO - Total Trades Today:    0
+2026-02-04 11:21:31,510 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:21:31,510 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:21:31,510 - INFO - ================================================================================
+2026-02-04 11:21:31,511 - INFO - Next scan in 60 seconds...
+2026-02-04 11:22:31,512 - INFO - ================================================================================
+2026-02-04 11:22:31,513 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:22:31,513 - INFO - Date: 04-02-2026 11:22:31
+2026-02-04 11:22:31,513 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:22:31,513 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:22:31,515 - INFO - ================================================================================
+2026-02-04 11:22:31,515 - INFO - Scanning 101 symbols...
+2026-02-04 11:22:48,860 - INFO - ================================================================================
+2026-02-04 11:22:48,860 - INFO - SCAN SUMMARY
+2026-02-04 11:22:48,860 - INFO - ================================================================================
+2026-02-04 11:22:48,862 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:22:48,862 - INFO - Signals Found:         0
+2026-02-04 11:22:48,862 - INFO - New Trades Executed:   0
+2026-02-04 11:22:48,862 - INFO - Active Positions:      0
+2026-02-04 11:22:48,862 - INFO - Total Trades Today:    0
+2026-02-04 11:22:48,864 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:22:48,864 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:22:48,865 - INFO - ================================================================================
+2026-02-04 11:22:48,865 - INFO - Next scan in 60 seconds...
+2026-02-04 11:23:48,867 - INFO - ================================================================================
+2026-02-04 11:23:48,867 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:23:48,867 - INFO - Date: 04-02-2026 11:23:48
+2026-02-04 11:23:48,867 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:23:48,867 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:23:48,867 - INFO - ================================================================================
+2026-02-04 11:23:48,867 - INFO - Scanning 101 symbols...
+2026-02-04 11:24:07,215 - INFO - ================================================================================
+2026-02-04 11:24:07,215 - INFO - SCAN SUMMARY
+2026-02-04 11:24:07,215 - INFO - ================================================================================
+2026-02-04 11:24:07,217 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:24:07,217 - INFO - Signals Found:         0
+2026-02-04 11:24:07,217 - INFO - New Trades Executed:   0
+2026-02-04 11:24:07,217 - INFO - Active Positions:      0
+2026-02-04 11:24:07,217 - INFO - Total Trades Today:    0
+2026-02-04 11:24:07,217 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:24:07,219 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:24:07,219 - INFO - ================================================================================
+2026-02-04 11:24:07,219 - INFO - Next scan in 60 seconds...
+2026-02-04 11:25:07,221 - INFO - ================================================================================
+2026-02-04 11:25:07,221 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:25:07,221 - INFO - Date: 04-02-2026 11:25:07
+2026-02-04 11:25:07,221 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:25:07,221 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:25:07,221 - INFO - ================================================================================
+2026-02-04 11:25:07,224 - INFO - Scanning 101 symbols...
+2026-02-04 11:25:23,132 - INFO - ================================================================================
+2026-02-04 11:25:23,133 - INFO - SCAN SUMMARY
+2026-02-04 11:25:23,133 - INFO - ================================================================================
+2026-02-04 11:25:23,135 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:25:23,135 - INFO - Signals Found:         0
+2026-02-04 11:25:23,135 - INFO - New Trades Executed:   0
+2026-02-04 11:25:23,135 - INFO - Active Positions:      0
+2026-02-04 11:25:23,135 - INFO - Total Trades Today:    0
+2026-02-04 11:25:23,135 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:25:23,135 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:25:23,135 - INFO - ================================================================================
+2026-02-04 11:25:23,135 - INFO - Next scan in 60 seconds...
+2026-02-04 11:26:23,138 - INFO - ================================================================================
+2026-02-04 11:26:23,138 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:26:23,138 - INFO - Date: 04-02-2026 11:26:23
+2026-02-04 11:26:23,140 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:26:23,140 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:26:23,140 - INFO - ================================================================================
+2026-02-04 11:26:23,140 - INFO - Scanning 101 symbols...
+2026-02-04 11:26:39,781 - INFO - ================================================================================
+2026-02-04 11:26:39,781 - INFO - SCAN SUMMARY
+2026-02-04 11:26:39,781 - INFO - ================================================================================
+2026-02-04 11:26:39,782 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:26:39,782 - INFO - Signals Found:         0
+2026-02-04 11:26:39,782 - INFO - New Trades Executed:   0
+2026-02-04 11:26:39,782 - INFO - Active Positions:      0
+2026-02-04 11:26:39,782 - INFO - Total Trades Today:    0
+2026-02-04 11:26:39,782 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:26:39,782 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:26:39,782 - INFO - ================================================================================
+2026-02-04 11:26:39,782 - INFO - Next scan in 60 seconds...
+2026-02-04 11:27:39,787 - INFO - ================================================================================
+2026-02-04 11:27:39,787 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:27:39,787 - INFO - Date: 04-02-2026 11:27:39
+2026-02-04 11:27:39,787 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:27:39,789 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:27:39,789 - INFO - ================================================================================
+2026-02-04 11:27:39,789 - INFO - Scanning 101 symbols...
+2026-02-04 11:27:57,024 - INFO - ================================================================================
+2026-02-04 11:27:57,024 - INFO - SCAN SUMMARY
+2026-02-04 11:27:57,026 - INFO - ================================================================================
+2026-02-04 11:27:57,026 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:27:57,026 - INFO - Signals Found:         0
+2026-02-04 11:27:57,026 - INFO - New Trades Executed:   0
+2026-02-04 11:27:57,026 - INFO - Active Positions:      0
+2026-02-04 11:27:57,026 - INFO - Total Trades Today:    0
+2026-02-04 11:27:57,026 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:27:57,026 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:27:57,026 - INFO - ================================================================================
+2026-02-04 11:27:57,026 - INFO - Next scan in 60 seconds...
+2026-02-04 11:28:57,032 - INFO - ================================================================================
+2026-02-04 11:28:57,033 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:28:57,034 - INFO - Date: 04-02-2026 11:28:57
+2026-02-04 11:28:57,035 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:28:57,037 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:28:57,037 - INFO - ================================================================================
+2026-02-04 11:28:57,038 - INFO - Scanning 101 symbols...
+2026-02-04 11:29:14,631 - INFO - ================================================================================
+2026-02-04 11:29:14,631 - INFO - SCAN SUMMARY
+2026-02-04 11:29:14,633 - INFO - ================================================================================
+2026-02-04 11:29:14,633 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:29:14,633 - INFO - Signals Found:         0
+2026-02-04 11:29:14,635 - INFO - New Trades Executed:   0
+2026-02-04 11:29:14,635 - INFO - Active Positions:      0
+2026-02-04 11:29:14,635 - INFO - Total Trades Today:    0
+2026-02-04 11:29:14,635 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:29:14,635 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:29:14,637 - INFO - ================================================================================
+2026-02-04 11:29:14,637 - INFO - Next scan in 60 seconds...
+2026-02-04 11:30:14,639 - INFO - ================================================================================
+2026-02-04 11:30:14,639 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:30:14,640 - INFO - Date: 04-02-2026 11:30:14
+2026-02-04 11:30:14,640 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:30:14,640 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:30:14,641 - INFO - ================================================================================
+2026-02-04 11:30:14,641 - INFO - Scanning 101 symbols...
+2026-02-04 11:30:33,879 - INFO - ================================================================================
+2026-02-04 11:30:33,881 - INFO - SCAN SUMMARY
+2026-02-04 11:30:33,882 - INFO - ================================================================================
+2026-02-04 11:30:33,882 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:30:33,886 - INFO - Signals Found:         0
+2026-02-04 11:30:33,886 - INFO - New Trades Executed:   0
+2026-02-04 11:30:33,886 - INFO - Active Positions:      0
+2026-02-04 11:30:33,887 - INFO - Total Trades Today:    0
+2026-02-04 11:30:33,887 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:30:33,889 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:30:33,889 - INFO - ================================================================================
+2026-02-04 11:30:33,889 - INFO - Next scan in 60 seconds...
+2026-02-04 11:31:33,891 - INFO - ================================================================================
+2026-02-04 11:31:33,891 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:31:33,891 - INFO - Date: 04-02-2026 11:31:33
+2026-02-04 11:31:33,891 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:31:33,891 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:31:33,891 - INFO - ================================================================================
+2026-02-04 11:31:33,891 - INFO - Scanning 101 symbols...
+2026-02-04 11:31:52,257 - INFO - ================================================================================
+2026-02-04 11:31:52,260 - INFO - SCAN SUMMARY
+2026-02-04 11:31:52,260 - INFO - ================================================================================
+2026-02-04 11:31:52,260 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:31:52,260 - INFO - Signals Found:         0
+2026-02-04 11:31:52,262 - INFO - New Trades Executed:   0
+2026-02-04 11:31:52,263 - INFO - Active Positions:      0
+2026-02-04 11:31:52,263 - INFO - Total Trades Today:    0
+2026-02-04 11:31:52,263 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:31:52,263 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:31:52,264 - INFO - ================================================================================
+2026-02-04 11:31:52,264 - INFO - Next scan in 60 seconds...
+2026-02-04 11:32:52,266 - INFO - ================================================================================
+2026-02-04 11:32:52,267 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:32:52,267 - INFO - Date: 04-02-2026 11:32:52
+2026-02-04 11:32:52,268 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:32:52,269 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:32:52,269 - INFO - ================================================================================
+2026-02-04 11:32:52,269 - INFO - Scanning 101 symbols...
+2026-02-04 11:33:08,040 - INFO - ================================================================================
+2026-02-04 11:33:08,040 - INFO - SCAN SUMMARY
+2026-02-04 11:33:08,043 - INFO - ================================================================================
+2026-02-04 11:33:08,043 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:33:08,043 - INFO - Signals Found:         0
+2026-02-04 11:33:08,043 - INFO - New Trades Executed:   0
+2026-02-04 11:33:08,045 - INFO - Active Positions:      0
+2026-02-04 11:33:08,045 - INFO - Total Trades Today:    0
+2026-02-04 11:33:08,045 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:33:08,046 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:33:08,046 - INFO - ================================================================================
+2026-02-04 11:33:08,046 - INFO - Next scan in 60 seconds...
+2026-02-04 11:34:08,047 - INFO - ================================================================================
+2026-02-04 11:34:08,047 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:34:08,047 - INFO - Date: 04-02-2026 11:34:08
+2026-02-04 11:34:08,047 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:34:08,047 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:34:08,047 - INFO - ================================================================================
+2026-02-04 11:34:08,047 - INFO - Scanning 101 symbols...
+2026-02-04 11:34:23,234 - INFO - ================================================================================
+2026-02-04 11:34:23,234 - INFO - SCAN SUMMARY
+2026-02-04 11:34:23,234 - INFO - ================================================================================
+2026-02-04 11:34:23,236 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:34:23,236 - INFO - Signals Found:         0
+2026-02-04 11:34:23,236 - INFO - New Trades Executed:   0
+2026-02-04 11:34:23,236 - INFO - Active Positions:      0
+2026-02-04 11:34:23,236 - INFO - Total Trades Today:    0
+2026-02-04 11:34:23,236 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:34:23,236 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:34:23,239 - INFO - ================================================================================
+2026-02-04 11:34:23,240 - INFO - Next scan in 60 seconds...
+2026-02-04 11:35:23,240 - INFO - ================================================================================
+2026-02-04 11:35:23,240 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:35:23,240 - INFO - Date: 04-02-2026 11:35:23
+2026-02-04 11:35:23,240 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:35:23,243 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:35:23,243 - INFO - ================================================================================
+2026-02-04 11:35:23,243 - INFO - Scanning 101 symbols...
+2026-02-04 11:35:41,515 - INFO - ================================================================================
+2026-02-04 11:35:41,515 - INFO - SCAN SUMMARY
+2026-02-04 11:35:41,517 - INFO - ================================================================================
+2026-02-04 11:35:41,517 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:35:41,517 - INFO - Signals Found:         0
+2026-02-04 11:35:41,518 - INFO - New Trades Executed:   0
+2026-02-04 11:35:41,518 - INFO - Active Positions:      0
+2026-02-04 11:35:41,518 - INFO - Total Trades Today:    0
+2026-02-04 11:35:41,518 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:35:41,518 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:35:41,518 - INFO - ================================================================================
+2026-02-04 11:35:41,518 - INFO - Next scan in 60 seconds...
+2026-02-04 11:36:41,522 - INFO - ================================================================================
+2026-02-04 11:36:41,522 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:36:41,522 - INFO - Date: 04-02-2026 11:36:41
+2026-02-04 11:36:41,523 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:36:41,523 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:36:41,523 - INFO - ================================================================================
+2026-02-04 11:36:41,523 - INFO - Scanning 101 symbols...
+2026-02-04 11:37:00,381 - INFO - ================================================================================
+2026-02-04 11:37:00,390 - INFO - SCAN SUMMARY
+2026-02-04 11:37:00,394 - INFO - ================================================================================
+2026-02-04 11:37:00,395 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:37:00,396 - INFO - Signals Found:         0
+2026-02-04 11:37:00,396 - INFO - New Trades Executed:   0
+2026-02-04 11:37:00,397 - INFO - Active Positions:      0
+2026-02-04 11:37:00,398 - INFO - Total Trades Today:    0
+2026-02-04 11:37:00,399 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:37:00,399 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:37:00,401 - INFO - ================================================================================
+2026-02-04 11:37:00,402 - INFO - Next scan in 60 seconds...
+2026-02-04 11:38:00,403 - INFO - ================================================================================
+2026-02-04 11:38:00,404 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:38:00,405 - INFO - Date: 04-02-2026 11:38:00
+2026-02-04 11:38:00,405 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:38:00,406 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:38:00,406 - INFO - ================================================================================
+2026-02-04 11:38:00,407 - INFO - Scanning 101 symbols...
+2026-02-04 11:38:16,360 - INFO - ================================================================================
+2026-02-04 11:38:16,361 - INFO - SCAN SUMMARY
+2026-02-04 11:38:16,361 - INFO - ================================================================================
+2026-02-04 11:38:16,362 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:38:16,362 - INFO - Signals Found:         0
+2026-02-04 11:38:16,362 - INFO - New Trades Executed:   0
+2026-02-04 11:38:16,362 - INFO - Active Positions:      0
+2026-02-04 11:38:16,362 - INFO - Total Trades Today:    0
+2026-02-04 11:38:16,362 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:38:16,362 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:38:16,362 - INFO - ================================================================================
+2026-02-04 11:38:16,362 - INFO - Next scan in 60 seconds...
+2026-02-04 11:39:16,366 - INFO - ================================================================================
+2026-02-04 11:39:16,366 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:39:16,366 - INFO - Date: 04-02-2026 11:39:16
+2026-02-04 11:39:16,366 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:39:16,366 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:39:16,366 - INFO - ================================================================================
+2026-02-04 11:39:16,369 - INFO - Scanning 101 symbols...
+2026-02-04 11:39:31,119 - INFO - ================================================================================
+2026-02-04 11:39:31,119 - INFO - SCAN SUMMARY
+2026-02-04 11:39:31,119 - INFO - ================================================================================
+2026-02-04 11:39:31,119 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:39:31,119 - INFO - Signals Found:         0
+2026-02-04 11:39:31,119 - INFO - New Trades Executed:   0
+2026-02-04 11:39:31,119 - INFO - Active Positions:      0
+2026-02-04 11:39:31,122 - INFO - Total Trades Today:    0
+2026-02-04 11:39:31,122 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:39:31,122 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:39:31,122 - INFO - ================================================================================
+2026-02-04 11:39:31,122 - INFO - Next scan in 60 seconds...
+2026-02-04 11:40:31,124 - INFO - ================================================================================
+2026-02-04 11:40:31,124 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:40:31,124 - INFO - Date: 04-02-2026 11:40:31
+2026-02-04 11:40:31,124 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:40:31,124 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:40:31,126 - INFO - ================================================================================
+2026-02-04 11:40:31,126 - INFO - Scanning 101 symbols...
+2026-02-04 11:40:51,516 - INFO - ================================================================================
+2026-02-04 11:40:51,518 - INFO - SCAN SUMMARY
+2026-02-04 11:40:51,518 - INFO - ================================================================================
+2026-02-04 11:40:51,518 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:40:51,518 - INFO - Signals Found:         0
+2026-02-04 11:40:51,520 - INFO - New Trades Executed:   0
+2026-02-04 11:40:51,520 - INFO - Active Positions:      0
+2026-02-04 11:40:51,520 - INFO - Total Trades Today:    0
+2026-02-04 11:40:51,520 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:40:51,520 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:40:51,522 - INFO - ================================================================================
+2026-02-04 11:40:51,522 - INFO - Next scan in 60 seconds...
+2026-02-04 11:41:51,524 - INFO - ================================================================================
+2026-02-04 11:41:51,526 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:41:51,526 - INFO - Date: 04-02-2026 11:41:51
+2026-02-04 11:41:51,526 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:41:51,530 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:41:51,532 - INFO - ================================================================================
+2026-02-04 11:41:51,535 - INFO - Scanning 101 symbols...
+2026-02-04 11:42:08,376 - INFO - ================================================================================
+2026-02-04 11:42:08,376 - INFO - SCAN SUMMARY
+2026-02-04 11:42:08,376 - INFO - ================================================================================
+2026-02-04 11:42:08,377 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:42:08,377 - INFO - Signals Found:         0
+2026-02-04 11:42:08,377 - INFO - New Trades Executed:   0
+2026-02-04 11:42:08,377 - INFO - Active Positions:      0
+2026-02-04 11:42:08,377 - INFO - Total Trades Today:    0
+2026-02-04 11:42:08,379 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:42:08,379 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:42:08,379 - INFO - ================================================================================
+2026-02-04 11:42:08,379 - INFO - Next scan in 60 seconds...
+2026-02-04 11:43:08,381 - INFO - ================================================================================
+2026-02-04 11:43:08,381 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:43:08,381 - INFO - Date: 04-02-2026 11:43:08
+2026-02-04 11:43:08,381 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:43:08,383 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:43:08,383 - INFO - ================================================================================
+2026-02-04 11:43:08,383 - INFO - Scanning 101 symbols...
+2026-02-04 11:43:25,557 - INFO - ================================================================================
+2026-02-04 11:43:25,557 - INFO - SCAN SUMMARY
+2026-02-04 11:43:25,557 - INFO - ================================================================================
+2026-02-04 11:43:25,561 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:43:25,561 - INFO - Signals Found:         0
+2026-02-04 11:43:25,561 - INFO - New Trades Executed:   0
+2026-02-04 11:43:25,563 - INFO - Active Positions:      0
+2026-02-04 11:43:25,563 - INFO - Total Trades Today:    0
+2026-02-04 11:43:25,563 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:43:25,563 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:43:25,565 - INFO - ================================================================================
+2026-02-04 11:43:25,566 - INFO - Next scan in 60 seconds...
+2026-02-04 11:44:25,567 - INFO - ================================================================================
+2026-02-04 11:44:25,567 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:44:25,567 - INFO - Date: 04-02-2026 11:44:25
+2026-02-04 11:44:25,567 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:44:25,570 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:44:25,570 - INFO - ================================================================================
+2026-02-04 11:44:25,570 - INFO - Scanning 101 symbols...
+2026-02-04 11:44:44,377 - INFO - ================================================================================
+2026-02-04 11:44:44,377 - INFO - SCAN SUMMARY
+2026-02-04 11:44:44,377 - INFO - ================================================================================
+2026-02-04 11:44:44,377 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:44:44,377 - INFO - Signals Found:         0
+2026-02-04 11:44:44,377 - INFO - New Trades Executed:   0
+2026-02-04 11:44:44,377 - INFO - Active Positions:      0
+2026-02-04 11:44:44,377 - INFO - Total Trades Today:    0
+2026-02-04 11:44:44,377 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:44:44,386 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:44:44,386 - INFO - ================================================================================
+2026-02-04 11:44:44,387 - INFO - Next scan in 60 seconds...
+2026-02-04 11:45:44,388 - INFO - ================================================================================
+2026-02-04 11:45:44,389 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:45:44,389 - INFO - Date: 04-02-2026 11:45:44
+2026-02-04 11:45:44,389 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:45:44,390 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:45:44,390 - INFO - ================================================================================
+2026-02-04 11:45:44,390 - INFO - Scanning 101 symbols...
+2026-02-04 11:46:03,906 - INFO - ================================================================================
+2026-02-04 11:46:03,906 - INFO - SCAN SUMMARY
+2026-02-04 11:46:03,911 - INFO - ================================================================================
+2026-02-04 11:46:03,912 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:46:03,912 - INFO - Signals Found:         0
+2026-02-04 11:46:03,913 - INFO - New Trades Executed:   0
+2026-02-04 11:46:03,913 - INFO - Active Positions:      0
+2026-02-04 11:46:03,914 - INFO - Total Trades Today:    0
+2026-02-04 11:46:03,914 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:46:03,915 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:46:03,915 - INFO - ================================================================================
+2026-02-04 11:46:03,916 - INFO - Next scan in 60 seconds...
+2026-02-04 11:47:03,916 - INFO - ================================================================================
+2026-02-04 11:47:03,916 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:47:03,916 - INFO - Date: 04-02-2026 11:47:03
+2026-02-04 11:47:03,916 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:47:03,916 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:47:03,916 - INFO - ================================================================================
+2026-02-04 11:47:03,916 - INFO - Scanning 101 symbols...
+2026-02-04 11:47:19,062 - INFO - ================================================================================
+2026-02-04 11:47:19,062 - INFO - SCAN SUMMARY
+2026-02-04 11:47:19,062 - INFO - ================================================================================
+2026-02-04 11:47:19,062 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:47:19,062 - INFO - Signals Found:         0
+2026-02-04 11:47:19,062 - INFO - New Trades Executed:   0
+2026-02-04 11:47:19,067 - INFO - Active Positions:      0
+2026-02-04 11:47:19,067 - INFO - Total Trades Today:    0
+2026-02-04 11:47:19,067 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:47:19,068 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:47:19,068 - INFO - ================================================================================
+2026-02-04 11:47:19,068 - INFO - Next scan in 60 seconds...
+2026-02-04 11:48:19,070 - INFO - ================================================================================
+2026-02-04 11:48:19,070 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-02-04 11:48:19,070 - INFO - Date: 04-02-2026 11:48:19
+2026-02-04 11:48:19,070 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\zerodha_live
+2026-02-04 11:48:19,070 - INFO - Data Source: Live CSV Data (Redis Stream)
+2026-02-04 11:48:19,072 - INFO - ================================================================================
+2026-02-04 11:48:19,072 - INFO - Scanning 101 symbols...
+2026-02-04 11:48:34,140 - INFO - ================================================================================
+2026-02-04 11:48:34,140 - INFO - SCAN SUMMARY
+2026-02-04 11:48:34,140 - INFO - ================================================================================
+2026-02-04 11:48:34,140 - INFO - Total Symbols Scanned: 101
+2026-02-04 11:48:34,140 - INFO - Signals Found:         0
+2026-02-04 11:48:34,140 - INFO - New Trades Executed:   0
+2026-02-04 11:48:34,144 - INFO - Active Positions:      0
+2026-02-04 11:48:34,144 - INFO - Total Trades Today:    0
+2026-02-04 11:48:34,144 - INFO - Cumulative P&L:        ₹+0.00
+2026-02-04 11:48:34,144 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-02-04 11:48:34,144 - INFO - ================================================================================
+2026-02-04 11:48:34,144 - INFO - Next scan in 60 seconds...
+2026-02-04 17:18:57,762 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 17:20:00,031 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 17:21:00,031 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 17:22:00,032 - INFO - Market closed. Waiting 60 seconds...
+2026-02-04 17:22:32,274 - INFO - 
+2026-02-04 17:22:32,274 - INFO - ================================================================================
+2026-02-04 17:22:32,274 - INFO - Bot stopped by user.
+2026-02-04 17:22:34,288 - INFO - 🔌 Redis connection closed
+2026-02-04 17:22:34,290 - INFO - Exiting gracefully...
+2026-02-04 17:22:34,290 - INFO - ================================================================================

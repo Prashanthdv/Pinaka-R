@@ -1,0 +1,64 @@
+Create Strategy
+- Market Starts at 9:15 AM
+- Wait for till 10:00 AM till 3 15m candle to complete
+- Once 15m 3 candle completed, Look for second and third candle , mark High and Low by analysing these 2 candles
+
+
+Multi-Indicator Confluence System (70+ score required)
+
+RSI - Overbought/oversold detection
+MACD - Trend & momentum confirmation
+EMAs (9,21,50) - Trend alignment
+Volume Analysis - Institutional confirmation
+ATR - Volatility-based risk management
+Pivot Points - Support/resistance levels
+
+Entry Requirements:
+Minimum 70/100 confluence score (high probability only)
+3+ indicator confirmations
+Volume 1.5x above average
+Trend alignment check
+Price action confirmation
+Risk Management:
+1% risk per trade
+1:2 minimum risk-reward ratio
+ATR-based dynamic stop loss & targets
+
+==============================
+
+
+- Example
+	- 09:45 AM Candle : XYZ stock Open - 100, Low - 90, High - 105, Close - 95
+ 	- 10:00 AM Candle : XYZ stock Open - 95, Low - 85, High - 110, Close - 99
+	- By analysing these 2 candles, Mark the High and low (High - 110, Low 85) 
+
+- Buy Entry - If The stock Break the High
+- Sell Entry - If the Stock Break the Low
+
+RNR: 1:1
+
+
+======================
+Akshatha Udupa Strategy
+========
+- Identify the momentum stocks for the intraday trading 
+	- Identify the stock moved >1% from yesturdays close
+- Identify the Top 10 Gainers Stocks 9:21
+-  
+
+======
+& "C:\Users\prash\Copilot Bots\BB Bot 30102025\.venv\Scripts\python.exe" scanner.py
+
+
+01012026: CONFIGURATION ADJUSTMENTS
+
+# Current problematic settings:
+'rsi_oversold': 35,  # Too extreme
+'rsi_overbought': 65,  # Too extreme
+ATR_MULTIPLIER_SL = 1.5  # Too tight
+
+# Recommended settings:
+'rsi_oversold': 40,  # More conservative
+'rsi_overbought': 60,  # More conservative
+ATR_MULTIPLIER_SL = 2.0  # More forgiving
+MIN_CONFLUENCE_SCORE = 75  # Raise from 70

@@ -1,0 +1,59 @@
+2026-01-24 11:23:15,419 - INFO - ================================================================================
+2026-01-24 11:23:15,419 - INFO - 🤖 BEST PERFORMANCE BOT - PAPER TRADING MODE
+2026-01-24 11:23:15,419 - INFO - ================================================================================
+2026-01-24 11:23:15,419 - INFO - Continuous scanning started. Press Ctrl+C to stop.
+2026-01-24 11:23:15,419 - INFO - New Trades: 09:55 - 14:30
+2026-01-24 11:23:15,419 - INFO - Square-Off Time: 15:10
+2026-01-24 11:23:15,419 - INFO - Max Concurrent Positions: 5
+2026-01-24 11:23:15,419 - INFO - Risk Per Trade: 1.0%
+2026-01-24 11:23:15,419 - INFO - ================================================================================
+2026-01-24 11:23:15,419 - INFO - 🔄 New trading day detected. Resetting daily counters.
+2026-01-24 11:23:15,419 - INFO - 📂 Loaded 0 active positions from file
+2026-01-24 11:23:15,419 - INFO - 📊 Today's stats: 0 trades, 0W/0L, P&L: ₹+0.00
+2026-01-24 11:23:15,419 - INFO - 🔄 Position monitoring thread started (10-second intervals)
+2026-01-24 11:23:15,419 - INFO - ================================================================================
+2026-01-24 11:23:15,419 - INFO - BEST PERFORMANCE BOT - MULTI-SYMBOL SCANNER
+2026-01-24 11:23:15,428 - INFO - Date: 24-01-2026 11:23:15
+2026-01-24 11:23:15,428 - INFO - Data Path: C:\Users\prash\Copilot Bots\Data\24012026
+2026-01-24 11:23:15,428 - INFO - ================================================================================
+2026-01-24 11:23:15,428 - INFO - ================================================================================
+2026-01-24 11:23:15,428 - INFO - 🔍 MARKET TREND ANALYSIS - DECISION MATRIX
+2026-01-24 11:23:15,428 - INFO - ================================================================================
+2026-01-24 11:23:15,428 - INFO - Fetching ^NSEI data on 15m timeframe...
+2026-01-24 11:23:20,990 - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=2d) (Yahoo error = "No data found, symbol may be delisted")
+2026-01-24 11:23:26,664 - ERROR - $MCDOWELL-N.NS: possibly delisted; no price data found  (period=2d) (Yahoo error = "No data found, symbol may be delisted")
+2026-01-24 11:23:29,667 - ERROR - $ZOMATO.NS: possibly delisted; no price data found  (period=2d) (Yahoo error = "No data found, symbol may be delisted")
+2026-01-24 11:23:30,457 - INFO - 📊 Market Breadth: 15 advancing, 82 declining, 0 unchanged
+2026-01-24 11:23:30,457 - INFO - 📊 Advance %: 15.5%
+2026-01-24 11:23:30,457 - INFO - 📈 Nifty Current Price: 25064.75
+2026-01-24 11:23:30,474 - ERROR - ❌ Market trend analysis error: Invalid format specifier '.2f if vwap else 'N/A'' for object of type 'float'
+2026-01-24 11:23:30,474 - ERROR - Invalid format specifier '.2f if vwap else 'N/A'' for object of type 'float'
+Traceback (most recent call last):
+  File "C:\Users\prash\Copilot Bots\Pinaka_Dev_V1_Recursion\market_analysis.py", line 187, in get_market_trend_decision
+    logger.info(f"📊 VWAP: {vwap:.2f if vwap else 'N/A'}")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Invalid format specifier '.2f if vwap else 'N/A'' for object of type 'float'
+2026-01-24 11:23:30,476 - INFO - 
+2026-01-24 11:23:30,477 - INFO - 🎯 TODAY'S MARKET DECISION: NEUTRAL
+2026-01-24 11:23:30,477 - INFO - 📝 Analysis error: Invalid format specifier '.2f if vwap else 'N/A'' for object of type 'float'
+2026-01-24 11:23:30,477 - INFO - ================================================================================
+2026-01-24 11:23:30,477 - INFO - 
+2026-01-24 11:23:30,478 - INFO - Scanning 100 symbols...
+2026-01-24 11:23:30,500 - INFO - ================================================================================
+2026-01-24 11:23:30,500 - INFO - SCAN SUMMARY
+2026-01-24 11:23:30,501 - INFO - ================================================================================
+2026-01-24 11:23:30,501 - INFO - Total Symbols Scanned: 100
+2026-01-24 11:23:30,502 - INFO - Signals Found:         0
+2026-01-24 11:23:30,502 - INFO - New Trades Executed:   0
+2026-01-24 11:23:30,502 - INFO - Active Positions:      0
+2026-01-24 11:23:30,502 - INFO - Total Trades Today:    0
+2026-01-24 11:23:30,503 - INFO - Cumulative P&L:        ₹+0.00
+2026-01-24 11:23:30,503 - INFO - ⏳ No trading signals found. Waiting for better setups...
+2026-01-24 11:23:30,503 - INFO - ================================================================================
+2026-01-24 11:23:30,505 - INFO - Next scan in 60 seconds...
+2026-01-24 11:23:33,487 - INFO - 
+2026-01-24 11:23:33,487 - INFO - ================================================================================
+2026-01-24 11:23:33,490 - INFO - Bot stopped by user.
+2026-01-24 11:23:35,428 - INFO - 🛑 Position monitoring thread stopped
+2026-01-24 11:23:35,429 - INFO - Exiting gracefully...
+2026-01-24 11:23:35,429 - INFO - ================================================================================
